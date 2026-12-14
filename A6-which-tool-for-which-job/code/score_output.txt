@@ -1,0 +1,21 @@
+tool         right   share   95% interval
+ChatGPT      1 of 3     33%   6% to 79%
+Claude       2 of 3     67%   21% to 94%
+Gemini       2 of 3     67%   21% to 94%
+Copilot      3 of 3    100%   44% to 100%
+all tools    8 of 12    67%   39% to 86%
+
+Pairs (Fisher's exact test, two-sided):
+  ChatGPT vs Claude: 1/3 vs 2/3, p = 1.00
+  ChatGPT vs Gemini: 1/3 vs 2/3, p = 1.00
+  ChatGPT vs Copilot: 1/3 vs 3/3, p = 0.40
+  Claude vs Gemini: 2/3 vs 2/3, p = 1.00
+  Claude vs Copilot: 2/3 vs 3/3, p = 1.00
+  Gemini vs Copilot: 2/3 vs 3/3, p = 1.00
+
+Items per tool needed before 90% vs 60% correct is clearly different
+    3 items each: p = 1.000
+   10 items each: p = 0.303
+   20 items each: p = 0.065
+   30 items each: p = 0.015
+   50 items each: p = 0.001

@@ -1,0 +1,20 @@
+std with ddof=0 (numpy default) instead of N-1
+    xc: largest difference 0.0001 (allowed 0.01), correlation with MATLAB 1.00000
+    peak latency: 16 of 16 channels identical
+    PASS
+scipy's default filtfilt padding instead of MATLAB's
+    xc: largest difference 0.0011 (allowed 0.01), correlation with MATLAB 0.99997
+    peak latency: 16 of 16 channels identical
+    PASS
+FFT resampling (scipy.signal.resample) instead of a polyphase filter
+    xc: largest difference 0.0000 (allowed 0.01), correlation with MATLAB 1.00000
+    peak latency: 16 of 16 channels identical
+    PASS
+butter(4) for the band-pass, reading MATLAB's butter(2) as 'order 2 is too low'
+    xc: largest difference 0.0095 (allowed 0.01), correlation with MATLAB 0.99698
+    peak latency: 12 of 16 channels identical
+    FAIL
+peak index +1 (forgetting that Python counts from 0)
+    xc: largest difference 0.0001 (allowed 0.01), correlation with MATLAB 1.00000
+    peak latency: 0 of 16 channels identical
+    FAIL

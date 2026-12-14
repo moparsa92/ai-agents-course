@@ -1,0 +1,10 @@
+audio: 177.56 s at 44100 Hz -> 2841008 samples at 16 kHz
+spectrogram: 201 frequency bins x 501 frames for 5 s (10 ms hop)
+Whisper log-mel input: 80 mel bins x 3000 frames (always padded to 30 s)
+
+wav2vec 2.0 base: 94.4 M parameters (4.2 M in the CNN front end)
+  10 s of audio -> 499 frames (50 per second), 13 hidden states of width 768
+
+Whisper tiny (38 M parameters), first 30 s, 139.9 s on CPU
+reference words (TextGrid, ends <= 30 s): 105; hypothesis words: 101
+word error rate: 0.086

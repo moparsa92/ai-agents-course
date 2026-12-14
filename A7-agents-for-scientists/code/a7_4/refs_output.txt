@@ -1,0 +1,12 @@
+Broderick (2019) 10.1016/j.cub.2018.01.080
+    PROBLEM: year 2019 is not a publication year of this paper ([2018])
+Crosse (2016) 10.3389/fnhum.2016.00640
+    PROBLEM: title does not match: the DOI belongs to 'Refining an Asynchronous Telerehabilitation Platform for Speech-Langua' by Hill
+Di Liberto (2015) 10.1016/j.cub.2015.08.030
+    ok: years on record [2015]
+Ding (2012) 10.1073/pnas.1205381109
+    ok: years on record [2012]
+Hartmann (2021) 10.1523/JNEUROSCI.2201-20.2021
+    DOI NOT FOUND: the DOI is not registered; the reference may not exist
+O'Sullivan (2015) 10.1093/cercor/bht355
+    ok: years on record [2014, 2015]

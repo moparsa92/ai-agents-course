@@ -1,0 +1,27 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	model(model)
+	tools(tools<hr/><small><em>__tools = list_stimuli, word_stats</em></small>)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> model;
+	model -.-> __end__;
+	model -.-> tools;
+	tools --> model;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+
+[system] You answer questions about the speech stimuli of an EEG dataset. Use the tools; never guess numbers. Give a short final answer with the numbers.
+[human] Which stimulus files are there, and for audio01: how many words does it have and what is its speech rate in words per minute?
+[ai] tool calls: [('list_stimuli', {})]
+[tool] audio01.TextGrid
+[ai] tool calls: [('word_stats', {'stimulus': 'audio01.TextGrid'})]
+[tool] {"words": 581, "distinct_words": 257, "mean_word_ms": 236.0, "pause_seconds": 40.43, "total_seconds": 177.54, "words_per_minute": 196.35}
+[ai] The stimulus files are: audio01.TextGrid. For audio01.TextGrid, it has 581 words and a speech rate of 196.35 words per minute.
+
+correct: True   messages: 7   seconds: 172

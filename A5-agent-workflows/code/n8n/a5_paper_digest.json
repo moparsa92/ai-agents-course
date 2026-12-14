@@ -1,0 +1,329 @@
+{
+ "name": "A5 paper digest: search, extract, check, write",
+ "nodes": [
+  {
+   "parameters": {},
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ],
+   "id": "trigger",
+   "name": "Start"
+  },
+  {
+   "parameters": {
+    "url": "https://api.openalex.org/works",
+    "sendQuery": true,
+    "queryParameters": {
+     "parameters": [
+      {
+       "name": "search",
+       "value": "EEG speech envelope temporal response function"
+      },
+      {
+       "name": "filter",
+       "value": "has_abstract:true,type:article"
+      },
+      {
+       "name": "per_page",
+       "value": "5"
+      },
+      {
+       "name": "select",
+       "value": "id,doi,title,publication_year,abstract_inverted_index"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    220,
+    0
+   ],
+   "id": "search",
+   "name": "Search OpenAlex"
+  },
+  {
+   "parameters": {
+    "fieldToSplitOut": "results",
+    "options": {}
+   },
+   "type": "n8n-nodes-base.splitOut",
+   "typeVersion": 1,
+   "position": [
+    440,
+    0
+   ],
+   "id": "split",
+   "name": "One item per paper"
+  },
+  {
+   "parameters": {
+    "mode": "runOnceForEachItem",
+    "jsCode": "// OpenAlex stores each abstract as an inverted index (word -> positions). Turn it back into text.\nconst inv = $json.abstract_inverted_index || {};\nconst words = [];\nfor (const [w, positions] of Object.entries(inv)) for (const p of positions) words[p] = w;\nreturn { json: { key: 'W' + ($itemIndex + 1), title: $json.title, year: $json.publication_year,\n                 doi: $json.doi, abstract: words.join(' ') } };"
+   },
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    660,
+    0
+   ],
+   "id": "rebuild",
+   "name": "Rebuild abstract"
+  },
+  {
+   "parameters": {
+    "promptType": "define",
+    "text": "=Abstract:\n{{ $json.abstract }}",
+    "hasOutputParser": true,
+    "options": {
+     "systemMessage": "You extract facts from one abstract of an EEG study. n_participants: the number of participants as an integer, or null if the abstract does not state it. population: one of normal-hearing adults, older adults, hearing-impaired, children, clinical (other), mixed, not stated (use not stated unless the abstract describes the participants). evidence: the exact sentence fragment from the abstract that states the number, copied character for character, or null. Never compute or guess.",
+     "maxIterations": 3
+    }
+   },
+   "type": "@n8n/n8n-nodes-langchain.agent",
+   "typeVersion": 3.1,
+   "position": [
+    880,
+    0
+   ],
+   "id": "extractor",
+   "name": "Extractor agent"
+  },
+  {
+   "parameters": {
+    "model": {
+     "__rl": true,
+     "value": "local",
+     "mode": "id"
+    },
+    "options": {
+     "temperature": 0
+    }
+   },
+   "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+   "typeVersion": 1.2,
+   "position": [
+    800,
+    220
+   ],
+   "id": "model-for-extractor",
+   "name": "Model for extractor",
+   "credentials": {
+    "openAiApi": {
+     "id": "localLLM",
+     "name": "Local model (D0 llm_server)"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "schemaType": "manual",
+    "inputSchema": "{\n \"type\": \"object\",\n \"properties\": {\n  \"n_participants\": {\n   \"type\": [\n    \"integer\",\n    \"null\"\n   ]\n  },\n  \"population\": {\n   \"type\": \"string\"\n  },\n  \"evidence\": {\n   \"type\": [\n    \"string\",\n    \"null\"\n   ]\n  }\n },\n \"required\": [\n  \"n_participants\",\n  \"population\",\n  \"evidence\"\n ]\n}"
+   },
+   "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+   "typeVersion": 1.3,
+   "position": [
+    1000,
+    220
+   ],
+   "id": "parser",
+   "name": "Structured output"
+  },
+  {
+   "parameters": {
+    "mode": "runOnceForEachItem",
+    "jsCode": "// The checker: code, not a model. The quote must be in the abstract and contain the number.\nconst paper = $('Rebuild abstract').item.json;\nconst ex = $json.output || {};\nconst norm = s => (s || '').replace(/\\s+/g, ' ').trim().toLowerCase();\nconst words = {twelve:12, thirteen:13, fourteen:14, fifteen:15, sixteen:16, seventeen:17, eighteen:18, nineteen:19,\n               twenty:20, thirty:30, forty:40, fifty:50};\nlet ok = true, why = 'no number reported';\nif (ex.n_participants !== null && ex.n_participants !== undefined) {\n  const ev = norm(ex.evidence);\n  const nums = (ev.match(/\\d+/g) || []).map(Number);\n  for (const [w, n] of Object.entries(words)) if (ev.includes(w)) nums.push(n);\n  ok = ev.length > 0 && norm(paper.abstract).includes(ev) && nums.includes(ex.n_participants);\n  why = ok ? 'quote found and contains the number' : 'quote missing from abstract or without the number';\n}\nreturn { json: { key: paper.key, year: paper.year, title: paper.title, n_participants: ok ? ex.n_participants : null,\n                 population: ex.population, evidence: ex.evidence, checked: ok, why } };"
+   },
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1240,
+    0
+   ],
+   "id": "checker",
+   "name": "Checker (code)"
+  },
+  {
+   "parameters": {
+    "aggregate": "aggregateAllItemData",
+    "destinationFieldName": "studies",
+    "options": {}
+   },
+   "type": "n8n-nodes-base.aggregate",
+   "typeVersion": 1,
+   "position": [
+    1460,
+    0
+   ],
+   "id": "aggregate",
+   "name": "Collect the facts"
+  },
+  {
+   "parameters": {
+    "promptType": "define",
+    "text": "=Facts (only rows with checked = true may be cited):\n{{ JSON.stringify($json.studies.filter(s => s.checked).map(s => ({key: s.key, year: s.year, n_participants: s.n_participants, population: s.population}))) }}\n\nWrite the paragraph: how many participants did these studies test, and in which populations?",
+    "options": {
+     "systemMessage": "You write one paragraph (80 to 120 words) for a lab meeting. Use ONLY the facts you are given. Every number you write must appear in the facts. Cite studies by their key in square brackets, for example [W1]. Plain, careful scientific English.",
+     "maxIterations": 3
+    }
+   },
+   "type": "@n8n/n8n-nodes-langchain.agent",
+   "typeVersion": 3.1,
+   "position": [
+    1680,
+    0
+   ],
+   "id": "writer",
+   "name": "Writer agent"
+  },
+  {
+   "parameters": {
+    "model": {
+     "__rl": true,
+     "value": "local",
+     "mode": "id"
+    },
+    "options": {
+     "temperature": 0
+    }
+   },
+   "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+   "typeVersion": 1.2,
+   "position": [
+    1680,
+    220
+   ],
+   "id": "model-for-writer",
+   "name": "Model for writer",
+   "credentials": {
+    "openAiApi": {
+     "id": "localLLM",
+     "name": "Local model (D0 llm_server)"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Start": {
+   "main": [
+    [
+     {
+      "node": "Search OpenAlex",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Search OpenAlex": {
+   "main": [
+    [
+     {
+      "node": "One item per paper",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "One item per paper": {
+   "main": [
+    [
+     {
+      "node": "Rebuild abstract",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Rebuild abstract": {
+   "main": [
+    [
+     {
+      "node": "Extractor agent",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Extractor agent": {
+   "main": [
+    [
+     {
+      "node": "Checker (code)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Checker (code)": {
+   "main": [
+    [
+     {
+      "node": "Collect the facts",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Collect the facts": {
+   "main": [
+    [
+     {
+      "node": "Writer agent",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Model for extractor": {
+   "ai_languageModel": [
+    [
+     {
+      "node": "Extractor agent",
+      "type": "ai_languageModel",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Structured output": {
+   "ai_outputParser": [
+    [
+     {
+      "node": "Extractor agent",
+      "type": "ai_outputParser",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Model for writer": {
+   "ai_languageModel": [
+    [
+     {
+      "node": "Writer agent",
+      "type": "ai_languageModel",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "active": false,
+ "id": "a5PaperDigest01",
+ "pinData": {}
+}

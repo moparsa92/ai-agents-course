@@ -1,0 +1,26 @@
+[
+ {
+  "id": "H1",
+  "hypothesis": "Older adults exhibit stronger speech envelope tracking due to enhanced neural gain in auditory cortex circuits that amplify envelope signals.",
+  "mechanism": "Increased neural gain in the auditory cortex, possibly due to compensatory mechanisms or synaptic plasticity, leads to stronger responses to envelope modulations despite reduced speech understanding in noise.",
+  "test": "Record EEG during speech-in-noise tasks with varying noise levels and envelope modulation rates; compare the amplitude of the envelope-related response in the auditory cortex (e.g., primary auditory cortex, A1) across age groups using time-frequency analysis to assess neural gain in response to envelope features."
+ },
+ {
+  "id": "H2",
+  "hypothesis": "Older adults show stronger envelope tracking due to increased cortical inhibition that selectively enhances envelope processing at the expense of fine spectral details.",
+  "mechanism": "Enhanced inhibitory control (e.g., via GABAergic interneurons) suppresses high-frequency spectral components, allowing the envelope to dominate neural responses, improving envelope tracking but impairing speech discrimination in noisy environments.",
+  "test": "Apply transcranial magnetic stimulation (TMS) to GABAergic interneuron-rich regions (e.g., auditory cortex) during speech envelope tracking and measure changes in envelope response strength and reconstruction accuracy using EEG-based time-frequency analysis."
+ },
+ {
+  "id": "H3",
+  "hypothesis": "Older adults have greater neural synchrony in the auditory cortex due to increased phase-locking to envelope modulations.",
+  "mechanism": "Age-related changes in neural oscillatory dynamics, particularly in the 10\u201315 Hz theta and gamma bands, lead to improved phase coherence with envelope modulations, enhancing tracking accuracy despite poor speech comprehension.",
+  "test": "Measure phase-locking values between the speech envelope and EEG oscillations in the theta and gamma bands during speech-in-noise exposure; compare phase coherence in older vs. younger adults using cross-spectral coherence analysis."
+ },
+ {
+  "id": "H4",
+  "hypothesis": "Older adults show stronger envelope tracking due to increased top-down attentional modulation from higher-order cortical areas.",
+  "mechanism": "Age-related changes in fronto-temporal connectivity enhance top-down attentional signals that bias auditory cortex toward envelope processing, improving tracking but not necessarily speech decoding in noise.",
+  "test": "Use EEG with a concurrent attentional task (e.g., focusing on speech envelope vs. pitch) to assess how attention modulates envelope tracking; compare the strength of envelope-related responses in older vs. younger adults under different attentional conditions using source localization and time-frequency analysis."
+ }
+]

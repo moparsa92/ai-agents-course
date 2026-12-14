@@ -1,0 +1,20 @@
+FOUND     O'Sullivan | 2015 | Cerebral Cortex | attentional selection cocktail party decoded single-trial EEG
+          -> O'Sullivan [2014, 2015] Cerebral Cortex: Attentional Selection in a Cocktail Party Environment Can Be Decoded from Single-Trial EEG  doi:10.1093/cercor/bht355
+CHECK     Wikman | 2022 | PLOS Biology | EEG temporal response function speech audiobook
+          -> Wikman [2024] PLOS Biology: Attention to audiovisual speech shapes neural processing through feedback-feedforward loop  doi:10.1371/journal.pbio.3002534
+FOUND     Weissbart | 2020 | Journal of Cognitive Neuroscience | cortical tracking surprisal continuous speech
+          -> Weissbart [2020] Journal of Cognitive Neuroscience: Cortical Tracking of Surprisal during Continuous Speech Comprehension  doi:10.1162/jocn_a_01467
+FOUND     Crosse | 2016 | Frontiers in Human Neuroscience | multivariate temporal response function toolbox
+          -> Crosse [2016] Frontiers in Human Neuroscience: The Multivariate Temporal Response Function (mTRF) Toolbox: A MATLAB Toolbox for Relating   doi:10.3389/fnhum.2016.00604
+FOUND     Vanthornhout | 2019 | Frontiers in Neuroscience | effect of task and attention on neural tracking of speech
+          -> Vanthornhout [2019] Frontiers in Neuroscience: Effect of Task and Attention on Neural Tracking of Speech  doi:10.3389/fnins.2019.00977
+FOUND     Orf | 2023 | iScience | target enhancement distractor suppression neural tracking
+          -> Orf [2023] iScience: Target enhancement but not distractor suppression in auditory neural tracking during conti  doi:10.1016/j.isci.2023.106849
+MISMATCH  Herrmann | 2025 | eLife | minimal background noise enhances neural speech tracking
+          -> Herrmann [2024] ?: Minimal background noise enhances neural speech tracking: Evidence of stochastic resonance  doi:10.7554/elife.100830.1
+FOUND     Drennan | 2019 | eNeuro | cortical tracking of complex sound envelopes
+          -> Drennan [2019] eneuro: Cortical Tracking of Complex Sound Envelopes: Modeling the Changes in Response with Intens  doi:10.1523/eneuro.0082-19.2019
+FOUND     Broderick | 2018 | Current Biology | electrophysiological correlates of semantic dissimilarity
+          -> Broderick [2018] Current Biology: Electrophysiological Correlates of Semantic Dissimilarity Reflect the Comprehension of Nat  doi:10.1016/j.cub.2018.01.080
+
+CHECK: 1, FOUND: 7, MISMATCH: 1

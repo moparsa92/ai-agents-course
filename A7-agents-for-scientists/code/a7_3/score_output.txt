@@ -1,0 +1,37 @@
+1. Code checks (no model, no person)
+   extractor A: 8 of 40 papers with a problem: {'direction_quote is not in the abstract': 6, 'n = 42 does not appear in its quote': 1, 'n = 40 does not appear in its quote': 1}
+   extractor B: 8 of 40 papers with a problem: {'direction_quote is not in the abstract': 6, 'n = 42 does not appear in its quote': 1, 'n = 40 does not appear in its quote': 1}
+
+2. Agreement between the two extractors (before looking at the gold labels)
+   study_type: 36 of 40 the same, Cohen's kappa = 0.67
+   direction : 36 of 40 the same, Cohen's kappa = 0.83
+   n         : 40 of 40 the same
+
+3. Accuracy against the person's labels
+   study_type: A 30/40, B 27/40; where A and B agree: 27/36 right
+   n         : A 39/40, B 39/40; where A and B agree: 39/40 right
+   direction : A 25/40, B 24/40; where A and B agree: 23/36 right
+
+4. Where the n values went wrong
+   P36: A=12 B=12 gold=None   (imagined phoneme classification)
+
+5. The adjudication queue: papers a person must read
+   13 of 40 papers go to a person
+   papers NOT in the queue that are still wrong: 17
+     P01: direction (A and B agree and pass the checks, but both are wrong)
+     P03: study_type (A and B agree and pass the checks, but both are wrong)
+     P07: study_type, direction (A and B agree and pass the checks, but both are wrong)
+     P09: direction (A and B agree and pass the checks, but both are wrong)
+     P11: study_type (A and B agree and pass the checks, but both are wrong)
+     P13: study_type (A and B agree and pass the checks, but both are wrong)
+     P14: study_type, direction (A and B agree and pass the checks, but both are wrong)
+     P15: direction (A and B agree and pass the checks, but both are wrong)
+     P17: study_type (A and B agree and pass the checks, but both are wrong)
+     P21: study_type (A and B agree and pass the checks, but both are wrong)
+     P22: direction (A and B agree and pass the checks, but both are wrong)
+     P25: study_type (A and B agree and pass the checks, but both are wrong)
+     P27: direction (A and B agree and pass the checks, but both are wrong)
+     P31: direction (A and B agree and pass the checks, but both are wrong)
+     P33: direction (A and B agree and pass the checks, but both are wrong)
+     P36: direction, n (A and B agree and pass the checks, but both are wrong)
+     P37: direction (A and B agree and pass the checks, but both are wrong)

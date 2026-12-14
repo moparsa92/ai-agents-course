@@ -1,0 +1,136 @@
+{
+ "summary": {
+  "studies_included": 17,
+  "studies_with_checked_n": 6,
+  "median_n": 27.5,
+  "min_n": 12,
+  "max_n": 1400,
+  "populations": {
+   "normal-hearing adults": 14,
+   "hearing-impaired": 1,
+   "clinical (other)": 1,
+   "not stated": 1
+  }
+ },
+ "studies": {
+  "W1": {
+   "title": "Decoding of the speech envelope from EEG using the VLAAI deep neural network",
+   "year": 2023,
+   "n_participants": 26,
+   "population": "normal-hearing adults",
+   "stimulus": "speech"
+  },
+  "W2": {
+   "title": "On the speech envelope in the cortical tracking of speech",
+   "year": 2024,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "speech in clear and noisy conditions"
+  },
+  "W3": {
+   "title": "Robust decoding of the speech envelope from EEG recordings through deep neural networks",
+   "year": 2022,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "clean speech"
+  },
+  "W4": {
+   "title": "Decoding the attended speech stream with multi-channel EEG: implications for online, daily-life applications",
+   "year": 2015,
+   "n_participants": 12,
+   "population": "normal-hearing adults",
+   "stimulus": "audiobook stories"
+  },
+  "W5": {
+   "title": "Auditory attention decoding from EEG-based Mandarin speech envelope reconstruction",
+   "year": 2022,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "Mandarin"
+  },
+  "W6": {
+   "title": "Neural Markers of Speech Comprehension: Measuring EEG Tracking of Linguistic Speech Representations, Controlling the Speech Acoustics",
+   "year": 2021,
+   "n_participants": 29,
+   "population": "normal-hearing adults",
+   "stimulus": "audiobook speech"
+  },
+  "W7": {
+   "title": "Delta/theta band EEG differentially tracks low and high frequency speech-derived envelopes",
+   "year": 2021,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "spectrally-limited speech-derived envelopes presented by individual and multiple noise carriers"
+  },
+  "W8": {
+   "title": "Decoding of speech acoustics from EEG: going beyond the amplitude envelope",
+   "year": 2026,
+   "n_participants": 38,
+   "population": "normal-hearing adults",
+   "stimulus": "intelligible and non-intelligible speech that was either unprocessed or spectrally degraded using vocoding"
+  },
+  "W9": {
+   "title": "The empirical replicability of task-based fMRI as a function of sample size",
+   "year": 2020,
+   "n_participants": 1400,
+   "population": "normal-hearing adults",
+   "stimulus": "not stated"
+  },
+  "W10": {
+   "title": "?sparse? temporal sampling in auditory fMRI",
+   "year": 1999,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "auditory stimulation"
+  },
+  "W11": {
+   "title": "The effects of data quantity on performance of temporal response function analyses of natural speech processing",
+   "year": 2023,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "continuous speech"
+  },
+  "W12": {
+   "title": "Modulation Spectra Capture EEG Responses to Speech Signals and Drive Distinct Temporal Response Functions",
+   "year": 2020,
+   "n_participants": 19,
+   "population": "normal-hearing adults",
+   "stimulus": "amplitude modulated noise with speech modulation spectrum and 1/f modulation spectra"
+  },
+  "W13": {
+   "title": "The Tracking of Speech Envelope in the Human Cortex",
+   "year": 2013,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "spoken story"
+  },
+  "W14": {
+   "title": "Neural tracking of the speech envelope in cochlear implant users",
+   "year": 2018,
+   "n_participants": null,
+   "population": "hearing-impaired",
+   "stimulus": "speech envelope"
+  },
+  "W15": {
+   "title": "Climate envelope, life history traits and the resilience of birds facing global change",
+   "year": 2007,
+   "n_participants": null,
+   "population": "clinical (other)",
+   "stimulus": "not stated"
+  },
+  "W16": {
+   "title": "Cortical Tracking of Complex Sound Envelopes: Modeling the Changes in Response with Intensity",
+   "year": 2019,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "amplitude-modulated noise and continuous speech"
+  },
+  "W17": {
+   "title": "Reduction in sound discrimination in noise is related to envelope similarity and not to a decrease in envelope tracking abilities",
+   "year": 2022,
+   "n_participants": null,
+   "population": "not stated",
+   "stimulus": "communication sounds"
+  }
+ }
+}

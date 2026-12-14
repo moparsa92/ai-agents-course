@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="60" y="66" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a" text-anchor="start">From text to vectors: what happens before the first Transformer layer</text>
+<text xml:space="preserve" x="60" y="102" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#475569" text-anchor="start">Real output of the o200k_base tokenizer (GPT-4o family). Each piece becomes an integer id, and each id selects one row of the embedding matrix.</text>
+<rect x="60" y="140" width="1480" height="70" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text xml:space="preserve" x="84" y="184" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#475569" text-anchor="start">1  Text</text>
+<text xml:space="preserve" x="240" y="184" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="500" fill="#0f172a" text-anchor="start">The EEG tracked the speech envelope during listening.</text>
+<path d="M800 214 V250" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="84" y="290" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#2563eb" text-anchor="start">2  Tokens</text>
+<text xml:space="preserve" x="84" y="400" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#7c3aed" text-anchor="start">3  Token ids</text>
+<rect x="240" y="258" width="71" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="275.5" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">The</text>
+<path d="M275.5 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="240" y="368" width="71" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="275.5" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">976</text>
+<rect x="323" y="258" width="86" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="366.0" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">␣EEG</text>
+<path d="M366.0 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="323" y="368" width="86" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="366.0" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">148212</text>
+<rect x="421" y="258" width="146" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="494.0" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">␣tracked</text>
+<path d="M494.0 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="421" y="368" width="146" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="494.0" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">59530</text>
+<rect x="579" y="258" width="86" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="622.0" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">␣the</text>
+<path d="M622.0 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="579" y="368" width="86" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="622.0" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">290</text>
+<rect x="677" y="258" width="131" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="742.5" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">␣speech</text>
+<path d="M742.5 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="677" y="368" width="131" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="742.5" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">18926</text>
+<rect x="820" y="258" width="161" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="900.5" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">␣envelope</text>
+<path d="M900.5 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="820" y="368" width="161" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="900.5" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">55992</text>
+<rect x="993" y="258" width="131" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1058.5" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">␣during</text>
+<path d="M1058.5 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="993" y="368" width="131" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="1058.5" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">3354</text>
+<rect x="1136" y="258" width="176" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1224.0" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">␣listening</text>
+<path d="M1224.0 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1136" y="368" width="176" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="1224.0" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">20192</text>
+<rect x="1324" y="258" width="70" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1359.0" y="292" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="middle">.</text>
+<path d="M1359.0 314 V360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1324" y="368" width="70" height="48" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="1359.0" y="399" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#7c3aed" text-anchor="middle">13</text>
+<text xml:space="preserve" x="240" y="446" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#475569" text-anchor="start">␣ marks a space. Most words carry their leading space, so &#x27; the&#x27; and &#x27;The&#x27; are different tokens.</text>
+<text xml:space="preserve" x="84" y="520" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0d9488" text-anchor="start">4  Embedding</text>
+<text xml:space="preserve" x="84" y="544" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0d9488" text-anchor="start">lookup</text>
+<rect x="300" y="490" width="560" height="330" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+<text xml:space="preserve" x="316" y="524" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">0</text>
+<text xml:space="preserve" x="390" y="524" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start">!</text>
+<rect x="500" y="510" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="528" y="510" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="556" y="510" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="584" y="510" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="612" y="510" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="640" y="510" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="668" y="510" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="696" y="510" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="724" y="510" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="752" y="510" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="780" y="510" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="808" y="510" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="842" y="524" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="start">…</text>
+<text xml:space="preserve" x="316" y="554" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">13</text>
+<text xml:space="preserve" x="390" y="554" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start">.</text>
+<rect x="500" y="540" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="528" y="540" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="556" y="540" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="584" y="540" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="612" y="540" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="640" y="540" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="668" y="540" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="696" y="540" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="724" y="540" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="752" y="540" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="780" y="540" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="808" y="540" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="842" y="554" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="start">…</text>
+<text xml:space="preserve" x="316" y="584" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">290</text>
+<text xml:space="preserve" x="390" y="584" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start"> the</text>
+<rect x="500" y="570" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="528" y="570" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="556" y="570" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="584" y="570" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="612" y="570" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="640" y="570" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="668" y="570" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="696" y="570" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="724" y="570" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="752" y="570" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="780" y="570" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="808" y="570" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="842" y="584" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="start">…</text>
+<text xml:space="preserve" x="316" y="614" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">976</text>
+<text xml:space="preserve" x="390" y="614" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start">The</text>
+<rect x="500" y="600" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="528" y="600" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="556" y="600" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="584" y="600" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="612" y="600" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="640" y="600" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="668" y="600" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="696" y="600" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="724" y="600" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="752" y="600" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="780" y="600" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="808" y="600" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="842" y="614" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="start">…</text>
+<text xml:space="preserve" x="316" y="644" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">…</text>
+<text xml:space="preserve" x="390" y="644" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start"></text>
+<text xml:space="preserve" x="316" y="674" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">18926</text>
+<text xml:space="preserve" x="390" y="674" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start"> speech</text>
+<rect x="500" y="660" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="528" y="660" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="556" y="660" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="584" y="660" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="612" y="660" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="640" y="660" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="668" y="660" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="696" y="660" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="724" y="660" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="752" y="660" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="780" y="660" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="808" y="660" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="842" y="674" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="start">…</text>
+<text xml:space="preserve" x="316" y="704" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">…</text>
+<text xml:space="preserve" x="390" y="704" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start"></text>
+<text xml:space="preserve" x="316" y="734" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">148212</text>
+<text xml:space="preserve" x="390" y="734" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start"> EEG</text>
+<rect x="500" y="720" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="528" y="720" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="556" y="720" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="584" y="720" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="612" y="720" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="640" y="720" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="668" y="720" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="696" y="720" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="724" y="720" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="752" y="720" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="780" y="720" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="808" y="720" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="842" y="734" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="start">…</text>
+<text xml:space="preserve" x="316" y="764" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">…</text>
+<text xml:space="preserve" x="390" y="764" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start"></text>
+<text xml:space="preserve" x="316" y="794" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">200018</text>
+<text xml:space="preserve" x="390" y="794" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155" text-anchor="start">last id</text>
+<rect x="500" y="780" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="528" y="780" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="556" y="780" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="584" y="780" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="612" y="780" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="640" y="780" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="668" y="780" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="696" y="780" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<rect x="724" y="780" width="24" height="20" rx="3" fill="#2dd4bf" stroke="none" stroke-width="0"/>
+<rect x="752" y="780" width="24" height="20" rx="3" fill="#ccfbf1" stroke="none" stroke-width="0"/>
+<rect x="780" y="780" width="24" height="20" rx="3" fill="#5eead4" stroke="none" stroke-width="0"/>
+<rect x="808" y="780" width="24" height="20" rx="3" fill="#99f6e4" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="842" y="794" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155" text-anchor="start">…</text>
+<text xml:space="preserve" x="300" y="850" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#334155" text-anchor="start">200,019 rows (one per token) × d columns (d = 768 in GPT-2, 4,096 in Llama 3 8B)</text>
+<path d="M870 655.0 H950" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="960" y="530" width="560" height="250" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text xml:space="preserve" x="984" y="570" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">5  A matrix of shape (9 tokens × d)</text>
+<text xml:space="preserve" x="984" y="606" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334155" text-anchor="start">This is all the Transformer ever sees.</text>
+<text xml:space="preserve" x="984" y="636" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334155" text-anchor="start">No letters, no words: 9 vectors of numbers.</text>
+<text xml:space="preserve" x="984" y="676" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334155" text-anchor="start">A position signal is added (GPT-2) or applied</text>
+<text xml:space="preserve" x="984" y="702" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334155" text-anchor="start">inside attention (RoPE, in Llama and most</text>
+<text xml:space="preserve" x="984" y="728" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#334155" text-anchor="start">current models), so word order is not lost.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1NjU2MzI4OS0zNTQ5LTQ3NzEtOTZlNC01ODA4ZGUxNWFiOTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPZZzoa0fQkyrQONKDlK+uEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0MGVlYzAxZi0xZWIzLTQ3MjAtYTQ3Mi1hZDA0NTlmMDg5ZmZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo37TcH0aEChhtrPiN8Mru0wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggsQVewtRxnje9Jr2diMby1pklsQt3K6DFIZXXPiLAPrCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFDvpzGLlIHXy94ofwvPEdEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMMDL9ytTkk0AXGZJetTQvaqv9YUzqqPt4Zopg2EkekwZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVjQZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU2NTYzMjg5LTM1NDktNDc3MS05NmU0LTU4MDhkZTE1YWI5Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE0ODdiM2U3LWJhYmUtNGQzZS1hNTg3LTI5MjYyZDVhZmE2Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCxBV7C1HGeN70mvZ2IxvLWmSWxC3croMUhldc+IsA+sKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjBLAH2S7NX7h86EmP3xHUJDCzE0Hb/ILBq/2tdXmGNOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCqGOkz+jOqHCw059+wSgolWbYUcCzb3UGGsuuZwVrNJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQC3MmZO5dWitVrvFJazmIKjTeAe/KwRE/Q++GAdRL8EP0x8O6VU/LM9QJW5AHJg7d2RpW/l0uQIqKS2bYrWoehE=</c2pa:manifest></metadata></svg>

@@ -1,0 +1,7 @@
+round 1: 0 problem(s)
+
+PAUSED for approval after 1 round(s). Open problems: none 
+
+Eighteen studies were included, with seven reporting a specified sample size. The median number of participants was 29, the minimum was 18, and the maximum was 90. Participants were drawn from normal-hearing adults (11 studies), not stated (4 studies), children (1 study), and hearing-impaired (1 study). Studies with reported sample sizes included 20 [W2], 18 [W3], 26 [W4], 36 [W10], 29 [W12], 85 [W8], and 90 [W18]. All studies involving normal-hearing adults were included in the analysis, with the majority focusing on speech envelope reconstruction or neural tracking in natural or noisy speech conditions.
+
+approved: True | rounds: 1

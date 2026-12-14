@@ -1,0 +1,22 @@
+EEG 177.6 s at 64 Hz, 128 channels; lags 0-400 ms; 16 PCs per layer
+
+features                                mean r  top-16 mean r
+envelope                                0.0223         0.0658
+layer 0                                 0.0046         0.0555
+layer 1                                -0.0084         0.0437
+layer 2                                -0.0163         0.0342
+layer 3                                -0.0039         0.0482
+layer 4                                -0.0184         0.0373
+layer 5                                -0.0177         0.0349
+layer 6                                -0.0154         0.0400
+layer 7                                -0.0226         0.0249
+layer 8                                -0.0173         0.0334
+layer 9                                -0.0172         0.0297
+layer 10                               -0.0120         0.0296
+layer 11                               -0.0333         0.0344
+layer 12                               -0.0291         0.0217
+layer 6, reversed audio (control)      -0.0015         0.0527
+
+envelope mean r 0.0223; circular-shift null: mean -0.0032, 95th percentile 0.0195; p = 0.050 (100 shifts)
+
+total 54 s

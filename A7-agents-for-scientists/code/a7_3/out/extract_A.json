@@ -1,0 +1,362 @@
+{
+ "P01": {
+  "study_type": "eeg_empirical",
+  "n": 20,
+  "n_quote": "Twenty young normal-hearing participants listened to audiobook excerpts with varying background noise levels while EEG was recorded.",
+  "direction": "backward",
+  "direction_quote": "A linear decoder was trained to reconstruct the speech envelope from the EEG data.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 20,\n  \"n_quote\": \"Twenty young normal-hearing participants listened to audiobook excerpts with varying background noise levels while EEG was recorded.\",\n  \"direction\": \"backward\",\n  \"direction_quote\": \"A linear decoder was trained to reconstruct the speech envelope from the EEG data.\"\n}",
+  "_seconds": 21.8
+ },
+ "P02": {
+  "study_type": "eeg_empirical",
+  "n": 18,
+  "n_quote": "For 18 normal hearing subjects the individual threshold of 50% speech intelligibility was determined by using a speech in noise test.",
+  "direction": "forward",
+  "direction_quote": "By using this TRF it is possible to predict the EEG signal for any speech signal.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 18,\n  \"n_quote\": \"For 18 normal hearing subjects the individual threshold of 50% speech intelligibility was determined by using a speech in noise test.\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"By using this TRF it is possible to predict the EEG signal for any speech signal.\"\n}",
+  "_seconds": 47.8
+ },
+ "P03": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "We have termed this response AESPA (Auditory Evoked Spread Spectrum Analysis) and it represents an estimate of the impulse response of the auditory system. It is obtained by assuming that the recorded electrophysiological function represents a convolution of the amplitude envelope of a continuous speech stream with the to-be-estimated impulse response.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"We have termed this response AESPA (Auditory Evoked Spread Spectrum Analysis) and it represents an estimate of the impulse response of the auditory system. It is obtained by assuming that the recorded electrophysiological function represents a convolution of the amplitude envelope of a continuous speech stream with the to-be-estimated impulse response.\"\n}",
+  "_seconds": 51.4
+ },
+ "P04": {
+  "study_type": "eeg_empirical",
+  "n": 24,
+  "n_quote": "EEG data from 24 participants listening to continuous speech",
+  "direction": "forward",
+  "direction_quote": "estimates the temporal response function (TRF), which is a regression model that minimises the error between the measured neural signal and a predictor derived from the stimulus",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 24,\n  \"n_quote\": \"EEG data from 24 participants listening to continuous speech\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"estimates the temporal response function (TRF), which is a regression model that minimises the error between the measured neural signal and a predictor derived from the stimulus\"\n}",
+  "_seconds": 58.4
+ },
+ "P05": {
+  "study_type": "eeg_empirical",
+  "n": 19,
+  "n_quote": "We recorded the EEG in 19 normal-hearing participants while they listened to two types of stimuli: Matrix sentences and a natural story.",
+  "direction": "both",
+  "direction_quote": "We also calculated temporal response functions (TRFs) to investigate the temporal characteristics of the brain responses in the EEG channels covering different brain areas. RESULTS: For both stimulus types, the correlation between the speech envelope and the reconstructed envelope increased with increasing SI. In addition, correlations were higher for the natural story than for the Matrix sentences. Similar to the linear decoder analysis, TRF amplitudes increased with increasing SI for both stimuli.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 19,\n  \"n_quote\": \"We recorded the EEG in 19 normal-hearing participants while they listened to two types of stimuli: Matrix sentences and a natural story.\",\n  \"direction\": \"both\",\n  \"direction_quote\": \"We also calculated temporal response functions (TRFs) to investigate the temporal characteristics of the brain responses in the EEG channels covering different brain areas. RESULTS: For both stimulus types, the correlation between the speech envelope and the reconstructed envelope increased with increasing SI. In addition, correlations were higher for the natural story than for the Matrix sentences. Similar to the linear decoder analysis, TRF amplitudes increased with increasing SI for both stimuli.\"\n}",
+  "_seconds": 67.2
+ },
+ "P06": {
+  "study_type": "method",
+  "n": null,
+  "n_quote": null,
+  "direction": "backward",
+  "direction_quote": "Decoding of the speech envelope from EEG using the VLAAI deep neural network",
+  "_raw": "{\n  \"study_type\": \"method\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"backward\",\n  \"direction_quote\": \"Decoding of the speech envelope from EEG using the VLAAI deep neural network\"\n}",
+  "_seconds": 38.8
+ },
+ "P07": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "Cortex of posteromedial HG, the presumed core of human auditory cortex, represented the envelope of speech stimuli in the AEP and ERBP.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"Cortex of posteromedial HG, the presumed core of human auditory cortex, represented the envelope of speech stimuli in the AEP and ERBP.\"\n}",
+  "_seconds": 51.7
+ },
+ "P08": {
+  "study_type": "eeg_empirical",
+  "n": 19,
+  "n_quote": "Cortical and subcortical electroencephalographic (EEG) responses to running speech from 19 normal-hearing listeners (12 female) were analyzed.",
+  "direction": "forward",
+  "direction_quote": "Using forward regression models, we confirm that responses to the rectified broadband speech signal yield temporal response functions consistent with wave V of the ABR",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 19,\n  \"n_quote\": \"Cortical and subcortical electroencephalographic (EEG) responses to running speech from 19 normal-hearing listeners (12 female) were analyzed.\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"Using forward regression models, we confirm that responses to the rectified broadband speech signal yield temporal response functions consistent with wave V of the ABR\"\n}",
+  "_seconds": 30.4
+ },
+ "P09": {
+  "study_type": "other_modality",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "We found that a well-defined zone in middle STG detects acoustic onset edges (local maxima in the envelope rate of change). Acoustic analyses demonstrated that timing of acoustic onset edges cues syllabic nucleus onsets, while their slope cues syllabic stress. Synthesized amplitude-modulated tone stimuli showed that steeper slopes elicited greater responses, confirming cortical encoding of amplitude change, not absolute amplitude.",
+  "_raw": "{\n  \"study_type\": \"other_modality\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"We found that a well-defined zone in middle STG detects acoustic onset edges (local maxima in the envelope rate of change). Acoustic analyses demonstrated that timing of acoustic onset edges cues syllabic nucleus onsets, while their slope cues syllabic stress. Synthesized amplitude-modulated tone stimuli showed that steeper slopes elicited greater responses, confirming cortical encoding of amplitude change, not absolute amplitude.\"\n}",
+  "_seconds": 30.2
+ },
+ "P10": {
+  "study_type": "eeg_empirical",
+  "n": 19,
+  "n_quote": "We presented these AM stimuli and a 10-min piece of natural speech to 19 human participants undergoing electroencephalography (EEG) recording.",
+  "direction": "forward",
+  "direction_quote": "We then used the TRFs of AM stimuli to predict neural responses to the speech signals",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 19,\n  \"n_quote\": \"We presented these AM stimuli and a 10-min piece of natural speech to 19 human participants undergoing electroencephalography (EEG) recording.\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"We then used the TRFs of AM stimuli to predict neural responses to the speech signals\"\n}",
+  "_seconds": 24.5
+ },
+ "P11": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "backward",
+  "direction_quote": "decoded EEG signals are typically correlated with the temporal envelopes of the speech signals of the separate speakers",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"backward\",\n  \"direction_quote\": \"decoded EEG signals are typically correlated with the temporal envelopes of the speech signals of the separate speakers\"\n}",
+  "_seconds": 17.0
+ },
+ "P12": {
+  "study_type": "eeg_empirical",
+  "n": 36,
+  "n_quote": "we recorded EEG from 36 healthy adults",
+  "direction": "both",
+  "direction_quote": "we constructed temporal response functions (TRFs) to decode speech amplitude information from EEG recorded as participants watched the discourse clips... Next, because the spatial and temporal properties of the forward TRF can be interpreted in a similar way to traditional event-related potentials, we constructed forward models of EEG elicited by the speech envelope",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 36,\n  \"n_quote\": \"we recorded EEG from 36 healthy adults\",\n  \"direction\": \"both\",\n  \"direction_quote\": \"we constructed temporal response functions (TRFs) to decode speech amplitude information from EEG recorded as participants watched the discourse clips... Next, because the spatial and temporal properties of the forward TRF can be interpreted in a similar way to traditional event-related potentials, we constructed forward models of EEG elicited by the speech envelope\"\n}",
+  "_seconds": 35.9
+ },
+ "P13": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "By modeling brain response characteristics through time-lagged regression between speech stimuli and neural responses, we propose a temporal response function-based representational similarity analysis method (TRF-RSA). This method models the dynamic time-lag mapping from continuous stimulus features to neural responses, effectively separating stimulus-driven coherent activity from high-dimensional noise.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"By modeling brain response characteristics through time-lagged regression between speech stimuli and neural responses, we propose a temporal response function-based representational similarity analysis method (TRF-RSA). This method models the dynamic time-lag mapping from continuous stimulus features to neural responses, effectively separating stimulus-driven coherent activity from high-dimensional noise.\"\n}",
+  "_seconds": 36.5
+ },
+ "P14": {
+  "study_type": "other_modality",
+  "n": null,
+  "n_quote": null,
+  "direction": "both",
+  "direction_quote": "analyzing their impact on the CTS. We present performance metrics for each method based on the recording of brain activity from participants listening to speech in clear and noisy conditions, utilizing intracranial EEG, MEG and EEG data.",
+  "_raw": "{\n  \"study_type\": \"other_modality\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"both\",\n  \"direction_quote\": \"analyzing their impact on the CTS. We present performance metrics for each method based on the recording of brain activity from participants listening to speech in clear and noisy conditions, utilizing intracranial EEG, MEG and EEG data.\"\n}",
+  "_seconds": 39.1
+ },
+ "P15": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "The temporal response function was used to identify the attended speech from EEG responses of tracking to the temporal envelopes of intact speech and high-RMS-level speech segments alone, respectively.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"The temporal response function was used to identify the attended speech from EEG responses of tracking to the temporal envelopes of intact speech and high-RMS-level speech segments alone, respectively.\"\n}",
+  "_seconds": 81.8
+ },
+ "P16": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "Cross- correlating the speech envelope with signals from individual EEG channels reveals clear differences between the neural representations of the envelopes of attended and unattended speech.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"Cross- correlating the speech envelope with signals from individual EEG channels reveals clear differences between the neural representations of the envelopes of attended and unattended speech.\"\n}",
+  "_seconds": 66.5
+ },
+ "P17": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "backward",
+  "direction_quote": "reconstructing the envelope of an attended speech stream from EEG recordings",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"backward\",\n  \"direction_quote\": \"reconstructing the envelope of an attended speech stream from EEG recordings\"\n}",
+  "_seconds": 103.5
+ },
+ "P18": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "backward",
+  "direction_quote": "The decoders aimed to solve the match-mismatch task: given a short temporal segment of EEG recordings, and two candidate speech segments, the task is to identify which of the two speech segments is temporally aligned, or matched, with the EEG segment.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"backward\",\n  \"direction_quote\": \"The decoders aimed to solve the match-mismatch task: given a short temporal segment of EEG recordings, and two candidate speech segments, the task is to identify which of the two speech segments is temporally aligned, or matched, with the EEG segment.\"\n}",
+  "_seconds": 81.2
+ },
+ "P19": {
+  "study_type": "eeg_empirical",
+  "n": 42,
+  "n_quote": "Twenty YNH and 22 older normal-hearing (ONH) participants listened to audiobook excerpts at various signal-to-noise ratios (SNRs) while EEG was recorded using 66 scalp electrodes and 12 in-ear-EEG electrodes.",
+  "direction": "backward",
+  "direction_quote": "A linear decoder reconstructed the speech envelope, and the Pearson's correlation was calculated between the reconstructed and speech-stimulus envelopes.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 42,\n  \"n_quote\": \"Twenty YNH and 22 older normal-hearing (ONH) participants listened to audiobook excerpts at various signal-to-noise ratios (SNRs) while EEG was recorded using 66 scalp electrodes and 12 in-ear-EEG electrodes.\",\n  \"direction\": \"backward\",\n  \"direction_quote\": \"A linear decoder reconstructed the speech envelope, and the Pearson's correlation was calculated between the reconstructed and speech-stimulus envelopes.\"\n}",
+  "_seconds": 57.7
+ },
+ "P20": {
+  "study_type": "other_modality",
+  "n": null,
+  "n_quote": null,
+  "direction": "other",
+  "direction_quote": null,
+  "_raw": "{\n  \"study_type\": \"other_modality\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"other\",\n  \"direction_quote\": null\n}",
+  "_seconds": 64.5
+ },
+ "P21": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "fitting of so-called temporal response functions (TRFs). TRFs have been used to study how auditory cortex tracks the amplitude envelope of acoustic stimuli, including continuous speech.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"fitting of so-called temporal response functions (TRFs). TRFs have been used to study how auditory cortex tracks the amplitude envelope of acoustic stimuli, including continuous speech.\"\n}",
+  "_seconds": 66.8
+ },
+ "P22": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "both",
+  "direction_quote": "Neural responses to transient and continuous auditory stimuli were analyzed using event-related potentials (ERPs) and temporal response functions (TRFs), respectively.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"both\",\n  \"direction_quote\": \"Neural responses to transient and continuous auditory stimuli were analyzed using event-related potentials (ERPs) and temporal response functions (TRFs), respectively.\"\n}",
+  "_seconds": 27.1
+ },
+ "P23": {
+  "study_type": "eeg_empirical",
+  "n": 40,
+  "n_quote": "n = 10 per group",
+  "direction": "both",
+  "direction_quote": "The resulting TRFs for channel Cz were used as input to machine learning algorithms for classification of PPA vs. healthy controls, three-way classification by PPA subtype, classification of a single PPA subtype relative to the other two (e.g., semantic vs. logopenic/nonfluent variant), and pairwise classification by PPA subtype.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 40,\n  \"n_quote\": \"n = 10 per group\",\n  \"direction\": \"both\",\n  \"direction_quote\": \"The resulting TRFs for channel Cz were used as input to machine learning algorithms for classification of PPA vs. healthy controls, three-way classification by PPA subtype, classification of a single PPA subtype relative to the other two (e.g., semantic vs. logopenic/nonfluent variant), and pairwise classification by PPA subtype.\"\n}",
+  "_seconds": 47.4
+ },
+ "P24": {
+  "study_type": "eeg_empirical",
+  "n": 17,
+  "n_quote": "Seventeen native English-speaking subjects with mild-to-moderate hearing loss.",
+  "direction": "forward",
+  "direction_quote": "detection of cortical responses to continuous speech using a single EEG channel",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 17,\n  \"n_quote\": \"Seventeen native English-speaking subjects with mild-to-moderate hearing loss.\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"detection of cortical responses to continuous speech using a single EEG channel\"\n}",
+  "_seconds": 131.9
+ },
+ "P25": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "backward",
+  "direction_quote": "The correlation coefficient between the reconstructed and candidate envelopes was calculated to determine the subject's auditory attention.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"backward\",\n  \"direction_quote\": \"The correlation coefficient between the reconstructed and candidate envelopes was calculated to determine the subject's auditory attention.\"\n}",
+  "_seconds": 47.7
+ },
+ "P26": {
+  "study_type": "eeg_empirical",
+  "n": 29,
+  "n_quote": "We investigated EEG responses to audiobook speech of 29 participants (22 females).",
+  "direction": "forward",
+  "direction_quote": "We examined whether these representations contribute unique information over and beyond acoustic neural tracking and each other.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 29,\n  \"n_quote\": \"We investigated EEG responses to audiobook speech of 29 participants (22 females).\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"We examined whether these representations contribute unique information over and beyond acoustic neural tracking and each other.\"\n}",
+  "_seconds": 32.4
+ },
+ "P27": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "we found that an improvement in speech detection coincided with an increase in correlation between the noisy speech and the EEG measured over a period of 30 min",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"we found that an improvement in speech detection coincided with an increase in correlation between the noisy speech and the EEG measured over a period of 30 min\"\n}",
+  "_seconds": 54.9
+ },
+ "P28": {
+  "study_type": "eeg_empirical",
+  "n": 8,
+  "n_quote": "We measured EEG in 8 participants who listened to speech in noise at a fixed signal-to-noise ratio",
+  "direction": "forward",
+  "direction_quote": "analyising the temporal response functions revealed that binaural unmasking also resulted in decreased peak latencies and increased peak amplitudes",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 8,\n  \"n_quote\": \"We measured EEG in 8 participants who listened to speech in noise at a fixed signal-to-noise ratio\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"analyising the temporal response functions revealed that binaural unmasking also resulted in decreased peak latencies and increased peak amplitudes\"\n}",
+  "_seconds": 98.2
+ },
+ "P29": {
+  "study_type": "eeg_empirical",
+  "n": 23,
+  "n_quote": "Twenty-three older adults (age range 65-80 years) listened to an audiobook embedded in noise while their electroencephalogram (EEG) was recorded.",
+  "direction": "forward",
+  "direction_quote": "Neural envelope tracking was measured by calculating temporal response functions (TRFs) between speech envelope and EEG.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 23,\n  \"n_quote\": \"Twenty-three older adults (age range 65-80 years) listened to an audiobook embedded in noise while their electroencephalogram (EEG) was recorded.\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"Neural envelope tracking was measured by calculating temporal response functions (TRFs) between speech envelope and EEG.\"\n}",
+  "_seconds": 48.7
+ },
+ "P30": {
+  "study_type": "eeg_empirical",
+  "n": 56,
+  "n_quote": "Fifty-six children, consisting of 33 boys and 23 girls aged between 3 and 8 years, participated in this study with a mean age of 5.64 (SD=1.33 years).",
+  "direction": "forward",
+  "direction_quote": "The TRF prediction coefficient, representing the correlation coefficient between actual data and data predicted by the model post-training and cross-validation, was selected for analysis. The mean value for prediction coefficients across the entire sample was 0.041 (range: \u20130.002 to 0.106). These coefficients were significantly different from zero (t(55)=13.1, p 0.001).",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 56,\n  \"n_quote\": \"Fifty-six children, consisting of 33 boys and 23 girls aged between 3 and 8 years, participated in this study with a mean age of 5.64 (SD=1.33 years).\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"The TRF prediction coefficient, representing the correlation coefficient between actual data and data predicted by the model post-training and cross-validation, was selected for analysis. The mean value for prediction coefficients across the entire sample was 0.041 (range: \u20130.002 to 0.106). These coefficients were significantly different from zero (t(55)=13.1, p 0.001).\"\n}",
+  "_seconds": 81.5
+ },
+ "P31": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "both",
+  "direction_quote": "We found that the attended speaker could be determined reliably from the envelope responses calculated from short periods of EEG, with accuracy improving as a function of sample length. Furthermore, envelope responses were far better indicators of attention than changes in either alpha power or steady-state responses.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"both\",\n  \"direction_quote\": \"We found that the attended speaker could be determined reliably from the envelope responses calculated from short periods of EEG, with accuracy improving as a function of sample length. Furthermore, envelope responses were far better indicators of attention than changes in either alpha power or steady-state responses.\"\n}",
+  "_seconds": 141.6
+ },
+ "P32": {
+  "study_type": "eeg_empirical",
+  "n": 18,
+  "n_quote": "Eighteen participants listened to a Flemish story, while their EEG was recorded.",
+  "direction": "forward",
+  "direction_quote": "The temporal response functions were used to predict EEG from the stimulus, and the predicted was compared with the recorded EEG, yielding a measure of cortical tracking of stimulus features.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 18,\n  \"n_quote\": \"Eighteen participants listened to a Flemish story, while their EEG was recorded.\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"The temporal response functions were used to predict EEG from the stimulus, and the predicted was compared with the recorded EEG, yielding a measure of cortical tracking of stimulus features.\"\n}",
+  "_seconds": 78.2
+ },
+ "P33": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "Tracking in the 1 to 6 Hz EEG bands differentially reflected low (0.2 - 0.83 kHz) and high (2.66 - 8 kHz) frequency speech-derived envelopes.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"Tracking in the 1 to 6 Hz EEG bands differentially reflected low (0.2 - 0.83 kHz) and high (2.66 - 8 kHz) frequency speech-derived envelopes.\"\n}",
+  "_seconds": 53.8
+ },
+ "P34": {
+  "study_type": "eeg_empirical",
+  "n": 38,
+  "n_quote": "Analysis was conducted using EEG from 38 young adults who heard intelligible and non-intelligible speech that was either unprocessed or spectrally degraded using vocoding.",
+  "direction": "backward",
+  "direction_quote": "We extracted a set of acoustic features which, alongside the envelope, characterised instantaneous properties of the speech spectrum (e.g. spectral slope) or spectral change over time (e.g. spectral flux). We establish the robustness of feature decoding by employing multiple model architectures and, in the case of linear decoders, by standardising decoding accuracy (Pearson's r) using randomly permuted surrogate data.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 38,\n  \"n_quote\": \"Analysis was conducted using EEG from 38 young adults who heard intelligible and non-intelligible speech that was either unprocessed or spectrally degraded using vocoding.\",\n  \"direction\": \"backward\",\n  \"direction_quote\": \"We extracted a set of acoustic features which, alongside the envelope, characterised instantaneous properties of the speech spectrum (e.g. spectral slope) or spectral change over time (e.g. spectral flux). We establish the robustness of feature decoding by employing multiple model architectures and, in the case of linear decoders, by standardising decoding accuracy (Pearson's r) using randomly permuted surrogate data.\"\n}",
+  "_seconds": 39.4
+ },
+ "P35": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "backward",
+  "direction_quote": "The decoding multivariate Temporal Response Function (decoder) or speech envelope reconstruction approach is a well-known tool for assessing the cortical tracking of speech envelope.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"backward\",\n  \"direction_quote\": \"The decoding multivariate Temporal Response Function (decoder) or speech envelope reconstruction approach is a well-known tool for assessing the cortical tracking of speech envelope.\"\n}",
+  "_seconds": 19.2
+ },
+ "P36": {
+  "study_type": "eeg_empirical",
+  "n": 12,
+  "n_quote": "An experimental session included twelve types of trial, ten of which involved the production of a phoneme in imagination.",
+  "direction": "forward",
+  "direction_quote": "Simple classification methods applied to spectrograms of EEG activity recorded during production of the imagined phonemes provide discrimination performance of high statistical significance.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": 12,\n  \"n_quote\": \"An experimental session included twelve types of trial, ten of which involved the production of a phoneme in imagination.\",\n  \"direction\": \"forward\",\n  \"direction_quote\": \"Simple classification methods applied to spectrograms of EEG activity recorded during production of the imagined phonemes provide discrimination performance of high statistical significance.\"\n}",
+  "_seconds": 25.1
+ },
+ "P37": {
+  "study_type": "eeg_empirical",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "By classifying each sound based on the EEG response, we found that speech, music, and impact sounds were classified better than other natural sounds.",
+  "_raw": "{\n  \"study_type\": \"eeg_empirical\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"By classifying each sound based on the EEG response, we found that speech, music, and impact sounds were classified better than other natural sounds.\"\n}",
+  "_seconds": 18.4
+ },
+ "P38": {
+  "study_type": "method",
+  "n": null,
+  "n_quote": null,
+  "direction": "forward",
+  "direction_quote": "TRF analysis decomposes the brain signal into distinct responses associated with the different predictor variables by estimating a multivariate TRF (mTRF), quantifying the influence of each predictor on brain responses as a function of time(-lags).",
+  "_raw": "{\n  \"study_type\": \"method\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"forward\",\n  \"direction_quote\": \"TRF analysis decomposes the brain signal into distinct responses associated with the different predictor variables by estimating a multivariate TRF (mTRF), quantifying the influence of each predictor on brain responses as a function of time(-lags).\"\n}",
+  "_seconds": 24.7
+ },
+ "P39": {
+  "study_type": "method",
+  "n": null,
+  "n_quote": null,
+  "direction": "backward",
+  "direction_quote": "The ADT network uses spatio-temporal convolution for feature extraction, followed by a transformer decoder to decode the speech envelopes.",
+  "_raw": "{\n  \"study_type\": \"method\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"backward\",\n  \"direction_quote\": \"The ADT network uses spatio-temporal convolution for feature extraction, followed by a transformer decoder to decode the speech envelopes.\"\n}",
+  "_seconds": 24.8
+ },
+ "P40": {
+  "study_type": "method",
+  "n": null,
+  "n_quote": null,
+  "direction": "backward",
+  "direction_quote": "could reconstruct the speech envelope by dynamically assigning weights according to the temporal self-attention and channel attention mechanisms of electroencephalogram (EEG)",
+  "_raw": "{\n  \"study_type\": \"method\",\n  \"n\": null,\n  \"n_quote\": null,\n  \"direction\": \"backward\",\n  \"direction_quote\": \"could reconstruct the speech envelope by dynamically assigning weights according to the temporal self-attention and channel attention mechanisms of electroencephalogram (EEG)\"\n}",
+  "_seconds": 29.8
+ }
+}

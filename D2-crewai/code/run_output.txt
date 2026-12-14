@@ -1,0 +1,55 @@
+To debug runs step by step, run `crewai traces enable`
+Using an approximate input token count for model 'local': assuming one token per four characters because a native token count is unavailable.
+The context window of model 'local' is unknown, so CrewAI assumes 8,192 tokens (6,963 usable). If the model's window is different, pass it as LLM(model=..., context_window_size=<tokens>).
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Speech stimulus analyst                                              │
+│                                                                              │
+│  Task: Which stimulus files are there, and for audio01: how many words does  │
+│  it have and what is its speech rate in words per minute?                    │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'local': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'local': assuming one token per four characters because a native token count is unavailable.
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'local': assuming one token per four characters because a native token count is unavailable.
+[Finalize] todos_count=0, todos_with_results=0
+╭─────────────────────────── ✅ Agent Final Answer ────────────────────────────╮
+│                                                                              │
+│  Agent: Speech stimulus analyst                                              │
+│                                                                              │
+│  Final Answer:                                                               │
+│  The stimulus file names: audio01.TextGrid                                   │
+│                                                                              │
+│  For audio01: word count is 581, and the speech rate is 196.35 words per     │
+│  minute.                                                                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────── 🤖 Agent Started ──────────────────────────────╮
+│                                                                              │
+│  Agent: Methods writer                                                       │
+│                                                                              │
+│  Task: Write one methods-section sentence describing the audio01 stimulus    │
+│  with the numbers measured.                                                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+WARNING:crewai.llms.base_llm:Using an approximate input token count for model 'local': assuming one token per four characters because a native token count is unavailable.
+
+[Finalize] todos_count=0, todos_with_results=0
+╭─────────────────────────── ✅ Agent Final Answer ────────────────────────────╮
+│                                                                              │
+│  Agent: Methods writer                                                       │
+│                                                                              │
+│  Final Answer:                                                               │
+│  The audio01 stimulus contains a word count of 581 and a speech rate of      │
+│  196.35 words per minute.                                                    │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+ANALYST: The stimulus file names: audio01.TextGrid
+
+For audio01: word count is 581, and the speech rate is 196.35 words per minute.
+WRITER: The audio01 stimulus contains a word count of 581 and a speech rate of 196.35 words per minute.
+correct (analyst): True   correct (writer): True   tokens: 2396   seconds: 250

@@ -1,0 +1,22 @@
+{
+ "H1": {
+  "weakness": "The hypothesis assumes that stronger cortical tracking of the speech envelope directly results from enhanced neural gain, but it does not account for potential confounds such as differences in attention, auditory processing strategies, or noise sensitivity that could influence both tracking and speech understanding.",
+  "alternative": "Older adults may show stronger speech envelope tracking due to increased attentional focus or behavioral strategies (e.g., greater effort in speech perception) rather than neural gain, which could explain both the enhanced tracking and poorer speech understanding in noise through inefficient signal-to-noise processing.",
+  "testability": 4
+ },
+ "H2": {
+  "weakness": "The hypothesis assumes a selective enhancement of envelope processing via increased cortical inhibition, but there is no direct evidence that GABAergic inhibition specifically suppresses spectral details in older adults during speech processing; such a selective effect has not been demonstrated in human EEG studies.",
+  "alternative": "Older adults may show stronger envelope tracking due to increased neural noise or reduced temporal precision in high-frequency processing, which could lead to a relative overrepresentation of the envelope because of degraded spectral resolution, rather than selective inhibition.",
+  "testability": 3
+ },
+ "H3": {
+  "weakness": "The hypothesis assumes that improved cortical tracking of the speech envelope directly results from increased phase-locking and neural synchrony, but it does not account for the known age-related decline in speech comprehension, which may be due to peripheral or higher-level processing deficits rather than enhanced neural tracking.",
+  "alternative": "Older adults may show stronger envelope tracking due to compensatory attentional or cognitive strategies (e.g., increased top-down modulation or auditory attentional control) rather than intrinsic neural synchrony. This could explain the improved tracking without corresponding gains in speech understanding, as comprehension depends on integration across multiple sensory and cognitive domains.",
+  "testability": 4
+ },
+ "H4": {
+  "weakness": "The hypothesis assumes a direct causal link between enhanced top-down attentional modulation and stronger envelope tracking, but does not account for alternative neurophysiological mechanisms such as increased neural noise, reduced temporal precision, or changes in gain control that could explain improved envelope tracking without improved speech understanding.",
+  "alternative": "Older adults may show stronger envelope tracking due to age-related changes in neural gain or sensory amplification (e.g., increased cortical gain in response to envelope cues), which could enhance signal detection without improving speech decoding in noise. This would be a bottom-up sensory amplification effect rather than top-down attentional modulation.",
+  "testability": 4
+ }
+}

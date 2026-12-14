@@ -1,0 +1,50 @@
+"""Figure for Course C11: cascade vs speech-to-speech voice agents."""
+import sys
+sys.path.insert(0, sys.path[0])
+from figlib import *
+out = sys.argv[1]
+s = S(1600, 900)
+s.t(60, 64, "Two ways to build a voice agent", 32, 800, "#0f172a")
+s.t(60, 98, "Human turn-taking gaps are about 200 ms. Every stage below spends part of that budget.", 17, 400, "#475569")
+s.t(60, 160, "1  Cascade (pipeline)", 22, 800, BLUE)
+st = [("VAD", "speech or silence?", "endpointing wait", SLT, SLT_L), ("ASR", "audio → text", "Whisper, streaming ASR", BLUE, BLUE_L),
+      ("LLM agent", "text → reply", "tools, any model", VIO, VIO_L), ("TTS", "text → audio", "first chunk latency", TEAL, TEAL_L)]
+for i, (h, a, b, c, cl) in enumerate(st):
+    x = 200 + i * 330
+    s.rect(x, 185, 270, 130, cl, c, 2, 14)
+    s.t(x + 20, 222, h, 20, 800, c)
+    s.t(x + 20, 256, a, 15.5, 400, "#1e293b")
+    s.t(x + 20, 286, b, 15.5, 400, "#475569")
+    s.arrow(f"M{x-52} 250 H{x-8}")
+s.t(60, 256, "speech in", 16, 700, "#475569")
+s.arrow("M1460 250 H1520")
+s.t(1478, 236, "audio", 15, 700, "#475569")
+s.t(200, 350, "+ each stage swappable and testable; transcript for logs; any LLM with any tools", 15.5, 400, "#1e293b")
+s.t(200, 378, "− delays add up; tone, emphasis, hesitation and speaker identity are lost at the ASR step", 15.5, 400, "#1e293b")
+s.t(60, 450, "2  Speech-to-speech (native audio model)", 22, 800, VIO)
+s.rect(200, 480, 250, 150, SLT_L, SLT, 2, 14)
+s.t(220, 516, "Audio encoder", 18, 800, SLT)
+s.t(220, 548, "log-Mel, 10 ms hop", 15, 400, "#1e293b")
+s.t(220, 576, "→ vectors every 20–80 ms", 15, 400, "#1e293b")
+s.rect(500, 480, 200, 150, AMB_L, AMB, 2, 14)
+s.t(520, 516, "Adapter", 18, 800, AMB)
+s.t(520, 548, "maps vectors into", 15, 400, "#1e293b")
+s.t(520, 576, "LLM embeddings", 15, 400, "#1e293b")
+s.rect(750, 480, 360, 150, VIO_L, VIO, 2, 14)
+s.t(770, 516, "LLM over audio + text tokens", 18, 800, VIO)
+s.t(770, 548, "same attention as for text (B3)", 15, 400, "#1e293b")
+s.t(770, 576, "predicts text and audio codes", 15, 400, "#1e293b")
+s.rect(1160, 480, 300, 150, TEAL_L, TEAL, 2, 14)
+s.t(1180, 516, "Codec decoder", 18, 800, TEAL)
+s.t(1180, 548, "discrete codes (RVQ)", 15, 400, "#1e293b")
+s.t(1180, 576, "→ waveform", 15, 400, "#1e293b")
+for x in (450, 700, 1110):
+    s.arrow(f"M{x} 555 H{x+42}")
+s.arrow("M148 555 H192")
+s.t(200, 668, "+ lower latency; hears and produces prosody, emotion, non-speech sounds; full duplex possible (listen while speaking)", 15.5, 400, "#1e293b")
+s.t(200, 696, "− harder to evaluate stage by stage; fewer model choices; tool use can lag text models; cost per minute", 15.5, 400, "#1e293b")
+s.rect(60, 740, 1480, 130, "#ffffff", "#cbd5e1", 1.5, 14)
+s.t(84, 778, "Turn-taking is the hard part", 19, 800, "#0f172a")
+s.t(84, 812, "endpointing too eager → cuts in mid-sentence  ·  too slow → awkward silence  ·  barge-in → must stop talking at once", 15.5, 400, "#1e293b")
+s.t(84, 842, "backchannels (mm-hm) are not interruptions  ·  echo: the agent hears itself", 15.5, 400, "#1e293b")
+s.save(out + "/voice-agents")

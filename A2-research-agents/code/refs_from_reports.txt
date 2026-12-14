@@ -1,0 +1,12 @@
+# ChatGPT deep research (free plan)
+O'Sullivan | 2015 | Cerebral Cortex | attentional selection cocktail party decoded single-trial EEG
+Wikman | 2022 | PLOS Biology | EEG temporal response function speech audiobook
+Weissbart | 2020 | Journal of Cognitive Neuroscience | cortical tracking surprisal continuous speech
+# Gemini deep research
+Crosse | 2016 | Frontiers in Human Neuroscience | multivariate temporal response function toolbox
+Vanthornhout | 2019 | Frontiers in Neuroscience | effect of task and attention on neural tracking of speech
+Orf | 2023 | iScience | target enhancement distractor suppression neural tracking
+Herrmann | 2025 | eLife | minimal background noise enhances neural speech tracking
+Drennan | 2019 | eNeuro | cortical tracking of complex sound envelopes
+# Perplexity (free, signed out)
+Broderick | 2018 | Current Biology | electrophysiological correlates of semantic dissimilarity

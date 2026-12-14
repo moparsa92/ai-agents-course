@@ -1,0 +1,81 @@
+
+--- step 1  (720 in, 16 out, 12 s)
+  tool data_summary({})
+   -> {"eeg_seconds": 177.56, "channels": 128, "sfreq_hz": 512.0, "eeg_filter_hz": [1.0, 40.0], "audio_seconds": 177.56, "available_features": "envelope; layer 0 .. layer 12 (wav2vec 2.0 base, 16 PCs); 'layer N reversed' = control from time-reversed audio"}
+
+--- step 2  (854 in, 29 out, 28 s)
+  tool speech_tracking({"features": "envelope", "band": "1-8"})
+   -> {"features": "envelope", "band_hz": "1-8", "mean_r_all_channels": 0.0226, "five_best_channels": {"D16": 0.08, "B19": 0.079, "D15": 0.076, "A12": 0.07, "A3": 0.069}, "weights_per_channel": 27, "training_seconds_per_fold": 142.1}
+
+--- step 3  (1009 in, 38 out, 30 s)
+  tool shift_null({"features": "envelope", "band": "1-8", "n_shifts": 50})
+   -> {"features": "envelope", "real_mean_r": 0.0226, "null_mean": -0.0052, "null_95th_percentile": 0.0168, "p_value": 0.059, "n_shifts": 50}
+
+--- step 4  (1128 in, 30 out, 24 s)
+  tool speech_tracking({"features": "layer 0", "band": "1-8"})
+   -> {"features": "layer 0", "band_hz": "1-8", "mean_r_all_channels": 0.0049, "five_best_channels": {"D16": 0.072, "A12": 0.066, "A11": 0.064, "D32": 0.063, "A10": 0.06}, "weights_per_channel": 432, "training_seconds_per_fold": 142.1}
+
+--- step 5  (1288 in, 39 out, 36 s)
+  tool shift_null({"features": "layer 0", "band": "1-8", "n_shifts": 50})
+   -> {"features": "layer 0", "real_mean_r": 0.0049, "null_mean": 0.0012, "null_95th_percentile": 0.0365, "p_value": 0.431, "n_shifts": 50}
+
+--- step 6  (1409 in, 30 out, 24 s)
+  tool speech_tracking({"features": "layer 3", "band": "1-8"})
+   -> {"features": "layer 3", "band_hz": "1-8", "mean_r_all_channels": -0.0037, "five_best_channels": {"C3": 0.068, "A5": 0.06, "A3": 0.053, "D16": 0.052, "A16": 0.049}, "weights_per_channel": 432, "training_seconds_per_fold": 142.1}
+
+--- step 7  (1566 in, 39 out, 54 s)
+  tool shift_null({"features": "layer 3", "band": "1-8", "n_shifts": 50})
+   -> {"features": "layer 3", "real_mean_r": -0.0037, "null_mean": 0.0067, "null_95th_percentile": 0.0395, "p_value": 0.608, "n_shifts": 50}
+
+--- step 8  (1687 in, 30 out, 20 s)
+  tool speech_tracking({"features": "layer 6", "band": "1-8"})
+   -> {"features": "layer 6", "band_hz": "1-8", "mean_r_all_channels": -0.0141, "five_best_channels": {"D16": 0.049, "C3": 0.044, "D17": 0.041, "A22": 0.04, "A6": 0.038}, "weights_per_channel": 432, "training_seconds_per_fold": 142.1}
+
+--- step 9  (1845 in, 39 out, 44 s)
+  tool shift_null({"features": "layer 6", "band": "1-8", "n_shifts": 50})
+   -> {"features": "layer 6", "real_mean_r": -0.0141, "null_mean": -0.0008, "null_95th_percentile": 0.0336, "p_value": 0.784, "n_shifts": 50}
+
+--- step 10  (1966 in, 30 out, 39 s)
+  tool speech_tracking({"features": "layer 9", "band": "1-8"})
+   -> {"features": "layer 9", "band_hz": "1-8", "mean_r_all_channels": -0.0149, "five_best_channels": {"C3": 0.047, "D11": 0.043, "C4": 0.036, "D16": 0.035, "A22": 0.032}, "weights_per_channel": 432, "training_seconds_per_fold": 142.1}
+
+--- step 11  (2125 in, 39 out, 35 s)
+  tool shift_null({"features": "layer 9", "band": "1-8", "n_shifts": 50})
+   -> {"features": "layer 9", "real_mean_r": -0.0149, "null_mean": -0.0019, "null_95th_percentile": 0.0326, "p_value": 0.725, "n_shifts": 50}
+
+--- step 12  (2246 in, 31 out, 29 s)
+  tool speech_tracking({"features": "layer 12", "band": "1-8"})
+   -> {"features": "layer 12", "band_hz": "1-8", "mean_r_all_channels": -0.0266, "five_best_channels": {"C5": 0.046, "C4": 0.042, "B32": 0.037, "C3": 0.035, "D16": 0.032}, "weights_per_channel": 432, "training_seconds_per_fold": 142.1}
+
+--- step 13  (2406 in, 40 out, 40 s)
+  tool shift_null({"features": "layer 12", "band": "1-8", "n_shifts": 50})
+   -> {"features": "layer 12", "real_mean_r": -0.0266, "null_mean": -0.001, "null_95th_percentile": 0.029, "p_value": 0.882, "n_shifts": 50}
+
+--- step 14  (2527 in, 32 out, 37 s)
+  tool speech_tracking({"features": "layer 12 reversed", "band": "1-8"})
+   -> {"features": "layer 12 reversed", "band_hz": "1-8", "mean_r_all_channels": -0.0059, "five_best_channels": {"C3": 0.056, "A3": 0.049, "A22": 0.048, "A23": 0.045, "D16": 0.043}, "weights_per_channel": 432, "training_seconds_per_fold": 142.1}
+
+--- step 15  (2690 in, 205 out, 88 s)
+model says: {
+  "envelope_r": 0.0226,
+  "envelope_null_p95": 0.0168,
+  "envelope_p": 0.059,
+  "envelope_tracked": false,
+  "best_layer": "layer 12",
+  "best_layer_r": -0.0266,
+  "best_layer_control_r": -0.0059,
+  "layer_beats_envelope": false,
+  "conclusion": "The envelope is not tracked (mean r = 0.0226 < 95th percentile of null = 0.0168). No layer beats the envelope in tracking, as all layers have lower mean r and fail to surpass the envelope in both tracking and control. The layer with the highest mean r (layer 12) is not better than the envelope, and its reversed control is not significantly better th
+
+===== final report (1644 s) =====
+{
+  "envelope_r": 0.0226,
+  "envelope_null_p95": 0.0168,
+  "envelope_p": 0.059,
+  "envelope_tracked": false,
+  "best_layer": "layer 12",
+  "best_layer_r": -0.0266,
+  "best_layer_control_r": -0.0059,
+  "layer_beats_envelope": false,
+  "conclusion": "The envelope is not tracked (mean r = 0.0226 < 95th percentile of null = 0.0168). No layer beats the envelope in tracking, as all layers have lower mean r and fail to surpass the envelope in both tracking and control. The layer with the highest mean r (layer 12) is not better than the envelope, and its reversed control is not significantly better than the real layer."
+}

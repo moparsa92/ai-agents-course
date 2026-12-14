@@ -1,0 +1,56 @@
+[
+ {
+  "a": "H1",
+  "b": "H2",
+  "winner": "H1",
+  "winner_swapped": "H2",
+  "consistent": false,
+  "reason": "A  \nA is more specific, more testable with EEG (as neural gain can be inferred from response amplitude and temporal dynamics in auditory cortex), and less easily explained away by the critique, as attention or processing strategies could still be measured and controlled in experimental designs.",
+  "reason_swapped": "A  \nA is more specific and testable with EEG because it directly links stronger envelope tracking to increased cortical inhibition, which can be measured through EEG markers of inhibition (e.g., GABAergic effects via TMS or spectral analysis of gamma oscillations), and the critique acknowledges a lack of direct evidence, making the hypothesis more falsifiable and grounded in measurable neural mechanisms."
+ },
+ {
+  "a": "H1",
+  "b": "H3",
+  "winner": "H1",
+  "winner_swapped": "H3",
+  "consistent": false,
+  "reason": "A  \nA is more specific and testable with EEG because it directly links stronger speech envelope tracking to enhanced neural gain, a measurable neural response that can be assessed via EEG-derived response functions and gain calculations, and it is less easily explained away by confounds than B, which relies on phase-locking\u2014a more peripheral and less directly measurable phenomenon\u2014while also being contradicted by the known decline in speech",
+  "reason_swapped": "A  \nA is more specific and directly testable with EEG by measuring phase-locking to envelope modulations, while addressing potential confounds like attention and processing strategies that could influence both tracking and speech understanding, making it less easily explained away than B."
+ },
+ {
+  "a": "H1",
+  "b": "H4",
+  "winner": "H1",
+  "winner_swapped": "H4",
+  "consistent": false,
+  "reason": "A  \nA is more specific and testable with EEG because it directly links stronger speech envelope tracking to enhanced neural gain in auditory cortex circuits, which can be measured through EEG-based temporal response functions and gain modulation analyses, and it is less easily explained away by alternative mechanisms than B, which relies on abstract attentional modulation.",
+  "reason_swapped": "A  \nA is more specific and testable with EEG because it directly links stronger envelope tracking to top-down attentional modulation, which can be measured through EEG sources like attention-related oscillatory changes (e.g., alpha/beta suppression) and functional connectivity between higher-order cortical areas and auditory cortex, and it is less easily explained away by alternative mechanisms than B, which invokes vague neurophysiological terms like"
+ },
+ {
+  "a": "H2",
+  "b": "H3",
+  "winner": "H2",
+  "winner_swapped": "H3",
+  "consistent": false,
+  "reason": "A  \nA is more specific and testable with EEG because it directly links increased cortical inhibition (a measurable EEG correlate via GABAergic markers or inhibition-based EEG measures like the P50 or oddball responses) to selective enhancement of envelope processing, and while the critique points out a lack of direct evidence, it does not invalidate the plausibility or testability of the mechanism in EEG studies.",
+  "reason_swapped": "A  \nA is more specific and directly testable with EEG, as it posits increased phase-locking to envelope modulations, which can be measured via temporal response functions and neural synchrony metrics in EEG data, whereas B's claim about cortical inhibition lacks direct evidence in human studies and is less directly testable."
+ },
+ {
+  "a": "H2",
+  "b": "H4",
+  "winner": "H2",
+  "winner_swapped": "H4",
+  "consistent": false,
+  "reason": "A  \nA is more specific and testable with EEG because it proposes a neurobiological mechanism (increased GABAergic inhibition) that can be directly assessed through EEG measures of inhibition (e.g., GABA-related oscillatory power or phase-locking), even if the selectivity is not fully proven, whereas B relies on a more abstract and less directly measurable process (top-down attention) that",
+  "reason_swapped": "A  \nA is more specific and testable with EEG because it directly links stronger envelope tracking to top-down attentional modulation, a mechanism that can be measured through EEG source localization and task-related changes in cortical activity, and it avoids assuming unproven mechanisms like selective GABAergic inhibition."
+ },
+ {
+  "a": "H3",
+  "b": "H4",
+  "winner": "H4",
+  "winner_swapped": "H4",
+  "consistent": true,
+  "reason": "B  \nB is more specific, more testable with EEG (e.g., via source localization of top-down modulation or attention-related signals), and less easily explained away by the critique, as it allows for disentangling attentional effects from other neurophysiological changes and provides clearer experimental pathways for validation.",
+  "reason_swapped": "A  \nA is more specific, more testable with EEG (e.g., via source localization of top-down modulation), and less easily explained away by the critique, as it directly links envelope tracking to attentional mechanisms that can be measured and manipulated in EEG studies, while acknowledging the disconnect between tracking and comprehension without assuming a direct causal link."
+ }
+]

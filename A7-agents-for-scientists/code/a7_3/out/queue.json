@@ -1,0 +1,46 @@
+{
+ "P04": [
+  "failed a code check"
+ ],
+ "P06": [
+  "study_type differs",
+  "failed a code check"
+ ],
+ "P12": [
+  "failed a code check"
+ ],
+ "P16": [
+  "direction differs"
+ ],
+ "P18": [
+  "study_type differs",
+  "failed a code check"
+ ],
+ "P19": [
+  "failed a code check"
+ ],
+ "P20": [
+  "direction differs",
+  "failed a code check"
+ ],
+ "P23": [
+  "direction differs",
+  "failed a code check"
+ ],
+ "P24": [
+  "direction differs",
+  "failed a code check"
+ ],
+ "P28": [
+  "failed a code check"
+ ],
+ "P34": [
+  "failed a code check"
+ ],
+ "P38": [
+  "study_type differs"
+ ],
+ "P39": [
+  "study_type differs"
+ ]
+}

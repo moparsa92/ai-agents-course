@@ -1,0 +1,13 @@
+tool,item,correct,note
+ChatGPT,ds004408 participant count,1,19 matches the files
+ChatGPT,ds004718 participant count,0,said 52; 51 have EEG files
+ChatGPT,ds005345 participant count,0,said 25; the files show 26
+Claude,ds004408 participant count,1,19 matches the files
+Claude,ds006434 participant count,1,total 66 right; one subgroup repeated from the README
+Claude,ds004718 participant count,0,said 52; counted folders not EEG files
+Gemini,ds004408 participant count,1,19 matches the files
+Gemini,ds004718 participant count,0,said 52; 51 have EEG files
+Gemini,ds006104 participant count,1,24 matches the files
+Copilot,ds004408 participant count,1,19 matches the files
+Copilot,ds006104 participant count,1,24 matches the files
+Copilot,ds008892 participant count,1,30 with EEG out of 40 IDs

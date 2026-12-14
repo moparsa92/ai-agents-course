@@ -1,0 +1,8 @@
+[tool_call_item] ResponseFunctionToolCall(arguments='{}', call_id='call_dfed4b9e', name='list_stimuli', type='function_call', id='__fake_id__', async_=None, caller=None, namespace=None, status=None, provider_data={'model': 'local', 'response_id': 'chatcmpl-e7a07b172b
+[tool_call_output_item] {'call_id': 'call_dfed4b9e', 'output': 'audio01.TextGrid', 'type': 'function_call_output'}
+[tool_call_item] ResponseFunctionToolCall(arguments='{"stimulus": "audio01.TextGrid"}', call_id='call_f27c50f9', name='word_stats', type='function_call', id='__fake_id__', async_=None, caller=None, namespace=None, status=None, provider_data={'model': 'local', 'respon
+[tool_call_output_item] {'call_id': 'call_f27c50f9', 'output': '{"words": 581, "distinct_words": 257, "mean_word_ms": 236.0, "pause_seconds": 40.43, "total_seconds": 177.54, "words_per_minute": 196.35}', 'type': 'function_call_output'}
+[message_output_item] ResponseOutputMessage(id='__fake_id__', content=[ResponseOutputText(annotations=[], text='The stimulus files are: audio01.TextGrid. For audio01.TextGrid, it has 581 words and a speech rate of 196.35 words per minute.', type='output_text', logprobs=[]
+
+FINAL: The stimulus files are: audio01.TextGrid. For audio01.TextGrid, it has 581 words and a speech rate of 196.35 words per minute.
+correct: True   model calls: 3   seconds: 25

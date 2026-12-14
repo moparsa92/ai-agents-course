@@ -1,0 +1,12 @@
+
+query: 'EEG speech study participants'
+  no permission filter     : [('participant-list', 0.36), ('ethics-approval', 0.33), ('seminar-notes', 0.18)]
+  as student                : [('ethics-approval', 0.33), ('seminar-notes', 0.18), ('protocol-eeg-v3', 0.05)]
+  as pi                     : [('participant-list', 0.36), ('ethics-approval', 0.33), ('seminar-notes', 0.18)]
+  as visitor                : [('seminar-notes', 0.18), ('salary-review', 0.05)]
+
+query: 'salaries of the EEG lab'
+  no permission filter     : [('grant-budget', 0.46), ('salary-review', 0.23), ('seminar-notes', 0.16)]
+  as student                : [('salary-review', 0.23), ('seminar-notes', 0.16), ('ethics-approval', 0.11)]
+  as pi                     : [('grant-budget', 0.46), ('salary-review', 0.23), ('seminar-notes', 0.16)]
+  as visitor                : [('salary-review', 0.23), ('seminar-notes', 0.16)]

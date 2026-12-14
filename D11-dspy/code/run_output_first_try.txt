@@ -1,0 +1,70 @@
+Traceback (most recent call last):
+  File "/opt/fw/lib/python3.13/site-packages/dspy/clients/errors.py", line 115, in error_boundary
+    yield
+  File "/opt/fw/lib/python3.13/site-packages/dspy/clients/execution.py", line 502, in execute
+    _attempt(lm, candidate, backend, provider, state, results)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/clients/execution.py", line 419, in _attempt
+    response = backend.complete(request)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/clients/engines/lm15_engine.py", line 157, in complete
+    return repair_tool_arguments(provider.complete(routed))
+                                 ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/_vendor/lm15/providers/_managed.py", line 37, in call
+    return method(_prepare(self), *args, **kwargs)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/_vendor/lm15/providers/openai.py", line 1542, in complete
+    return BaseProviderLM.complete(self, request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/_vendor/lm15/providers/_managed.py", line 37, in call
+    return method(_prepare(self), *args, **kwargs)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/_vendor/lm15/providers/base.py", line 712, in complete
+    raise self._http_error(resp)
+dspy._vendor.lm15.errors.InvalidRequestError: invalid_request (openai, HTTP 404)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/ai-agents-course/D11-dspy/code/d11_dspy.py", line 35, in <module>
+    pred = agent(question=common.TASK)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/utils/callback.py", line 402, in sync_wrapper
+    return fn(instance, *args, **kwargs)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/primitives/module.py", line 110, in __call__
+    return self.forward(*args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/predict/react.py", line 148, in forward
+    pred = self.react(
+        history=history,
+        tools=list(self.tools.values()),
+        **turn_inputs,
+    )
+  File "/opt/fw/lib/python3.13/site-packages/dspy/predict/predict.py", line 144, in __call__
+    return super().__call__(**kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/utils/callback.py", line 402, in sync_wrapper
+    return fn(instance, *args, **kwargs)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/primitives/module.py", line 110, in __call__
+    return self.forward(*args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/predict/predict.py", line 272, in forward
+    completions = adapter(lm, lm_kwargs=config, signature=signature, demos=demos, inputs=kwargs)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/adapters/chat_adapter.py", line 88, in __call__
+    return super().__call__(lm, lm_kwargs, signature, demos, inputs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/clients/capabilities.py", line 80, in wrapper
+    return fn(self, lm, lm_kwargs, *args, **kwargs)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/adapters/base.py", line 295, in __call__
+    responses = [lm(candidate, **options) for candidate, options in _candidate_calls(lm, lm_kwargs, request)]
+                 ~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/utils/callback.py", line 402, in sync_wrapper
+    return fn(instance, *args, **kwargs)
+  File "/opt/fw/lib/python3.13/site-packages/dspy/clients/base_lm.py", line 209, in __call__
+    return finalize(self, call, execute(self, call))
+                                ~~~~~~~^^^^^^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/clients/execution.py", line 501, in execute
+    with error_boundary(lm.model, provider=provider, unexpected=True):
+         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/fw/lib/python3.13/site-packages/dspy/clients/errors.py", line 122, in error_boundary
+    raise error from exc
+dspy.utils.exceptions.LMInvalidRequestError: [openai/local]

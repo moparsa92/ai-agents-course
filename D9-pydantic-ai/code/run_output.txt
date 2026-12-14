@@ -1,0 +1,24 @@
+                 pydantic-ai v2.81.0 • Python 3.13.18
+
+      / \        agent: agent • model: openai:local • output: StimulusAnswer • tools: 2
+     /   \         capabilities: 0
+   /___.___\
+  /    |    \    observability: off — see every model and tool call live, with cost
+/      |      \    set it up free with Pydantic Logfire: uvx logfire-cli wizard --task pydantic-ai
+`---.._|_..---'    or use any OpenTelemetry backend: https://pydantic.dev/docs/ai/logfire/#otel
+
+                 goes away once observability is on — or PYDANTIC_AI_NO_BANNER=1
+/mnt/attach/project-files/ai-agents-course/D9-pydantic-ai/code/d9_pydantic_ai.py:37: PydanticAIDeprecationWarning: `usage` is a property, not a method: use `.usage` instead of `.usage()`.
+  out, requests = result.output, result.usage().requests
+[user-prompt] Which stimulus files are there, and for audio01: how many words does it have and what is its speech rate in words per minute?
+[tool-call] {}
+[tool-return] audio01.TextGrid
+[tool-call] {"stimulus": "audio01.TextGrid"}
+[tool-return] {"words": 581, "distinct_words": 257, "mean_word_ms": 236.0, "pause_seconds": 40.43, "total_seconds": 177.54, "words_per_minute": 196.35}
+[text] ["audio01.TextGrid"], 581, 196.35
+[retry-feedback] [{'type': 'json_invalid', 'loc': (), 'msg': 'Invalid JSON: trailing characters at line 1 column 21', 'input': '["audio01.TextGrid"], 581, 196.35'}]
+[tool-call] {"stimuli": ["audio01.TextGrid"], "words": 581, "words_per_minute": 196.35}
+[tool-return] Final result processed.
+
+OUTPUT: StimulusAnswer(stimuli=['audio01.TextGrid'], words=581, words_per_minute=196.35)
+correct: True   requests: 4   seconds: 37

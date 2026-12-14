@@ -1,0 +1,16 @@
+Statements the model found:
+    26 recorded  quote found: Twenty-six participants were recorded.
+     2 excluded  quote found: Two were excluded because of excessive artefacts, leaving 24 for analysis
+    24 analysed  quote found: leaving 24 for analysis
+    25 recorded  quote found: Across all 25 participants, the drop in accuracy from quiet to high noise correlated with listening effort
+
+N implied by the degrees of freedom (code):
+  t(23)        N = 24   (paired t: df + 1)
+  t(23)        N = 24   (paired t: df + 1)
+  t(23)        N = 24   (paired t: df + 1)
+  r(22)        N = 24   (correlation: df + 2)
+  F(2, 46)     N = 24   (repeated-measures F: 46/2 + 1)
+  F(2, 44)     N = 23   (repeated-measures F: 44/2 + 1)
+
+analysed N stated: [24]; N implied by the statistics: [23.0, 24]
+INCONSISTENT: the sample size differs between places. A person must find out which is right.

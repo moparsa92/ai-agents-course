@@ -1,0 +1,143 @@
+TRAJECTORY:
+PREDICTION FIELDS: ['stimuli', 'words', 'words_per_minute', 'history', 'termination_reason']
+
+OUTPUT: ['audio01.TextGrid'] 581 196.35
+correct: True   lm calls: 3   seconds: 156
+
+THE PROMPT DSPY WROTE (last call):
+
+
+
+
+[time removed]
+
+System message:
+
+Your input fields are:
+1. `question` (Union[str, NoneType]): 
+2. `history` (History): 
+3. `tools` (list[Tool]): 
+4. `turn_budget` (str): Your current turn and how many turns remain before you must submit.
+Your output fields are:
+1. `next_thought` (str): 
+2. `tool_calls` (ToolCalls): 
+    Type description of ToolCalls: Tool calls must be a JSON object with `tool_calls`, a list of calls. Each call must include `name` and `args`. Example: {"tool_calls": [{"name": "search", "args": {"query": "cats"}}]}
+Output format (replace placeholders):
+<next_thought>
+{next_thought}
+</next_thought>
+
+<tool_calls>
+{tool_calls}        # note: the value you produce must adhere to the JSON schema: {"type": "object", "$defs": {"ToolCall": {"type": "object", "properties": {"args": {"type": "object", "additionalProperties": true, "title": "Args"}, "name": {"type": "string", "title": "Name"}}, "required": ["name", "args"], "title": "ToolCall"}}, "properties": {"tool_calls": {"type": "array", "items": {"$ref": "#/$defs/ToolCall"}, "title": "Tool Calls"}}, "required": ["tool_calls"], "title": "ToolCalls"}
+</tool_calls>
+In adhering to this structure, your objective is: 
+        Answer questions about the speech stimuli of an EEG dataset. Use the tools; never guess numbers.
+        You are an Agent. Use the supplied tools to produce `stimuli`, `words`, `words_per_minute` from `question`.
+        Call tools when more information is needed.
+        When the final answer is ready, call `submit` with `stimuli`, `words`, `words_per_minute`.
+        The available tools are: `list_stimuli`, `word_stats`, `submit`.
+
+
+User message:
+
+<question>
+Which stimulus files are there, and for audio01: how many words does it have and what is its speech rate in words per minute?
+</question>
+
+<turn_budget>
+Turn 1 of 6 (5 more after this one).
+</turn_budget>
+
+Output format (replace placeholders):
+<next_thought>
+{next_thought}
+</next_thought>
+
+<tool_calls>
+{tool_calls}        # note: the value you produce must adhere to the JSON schema: {"type": "object", "$defs": {"ToolCall": {"type": "object", "properties": {"args": {"type": "object", "additionalProperties": true, "title": "Args"}, "name": {"type": "string", "title": "Name"}}, "required": ["name", "args"], "title": "ToolCall"}}, "properties": {"tool_calls": {"type": "array", "items": {"$ref": "#/$defs/ToolCall"}, "title": "Tool Calls"}}, "required": ["tool_calls"], "title": "ToolCalls"}
+</tool_calls>
+
+Use this format for text outputs. Put field tags on separate lines. Write string values literally, without XML or JSON escaping.
+
+
+Assistant message:
+
+<next_thought>
+First, I need to list all the stimulus files to identify the available TextGrid files. After that, I will retrieve the word count and speech rate for audio01 using the word_stats tool. Finally, I will submit the results.
+</next_thought>
+list_stimuli: {}
+
+
+
+Tool message:
+
+tool result call_0_0: audio01.TextGrid
+
+
+
+User message:
+
+<turn_budget>
+Turn 2 of 6 (4 more after this one).
+</turn_budget>
+
+Output format (replace placeholders):
+<next_thought>
+{next_thought}
+</next_thought>
+
+<tool_calls>
+{tool_calls}        # note: the value you produce must adhere to the JSON schema: {"type": "object", "$defs": {"ToolCall": {"type": "object", "properties": {"args": {"type": "object", "additionalProperties": true, "title": "Args"}, "name": {"type": "string", "title": "Name"}}, "required": ["name", "args"], "title": "ToolCall"}}, "properties": {"tool_calls": {"type": "array", "items": {"$ref": "#/$defs/ToolCall"}, "title": "Tool Calls"}}, "required": ["tool_calls"], "title": "ToolCalls"}
+</tool_calls>
+
+Use this format for text outputs. Put field tags on separate lines. Write string values literally, without XML or JSON escaping.
+
+
+Assistant message:
+
+word_stats: {"stimulus": "audio01.TextGrid"}
+
+
+
+Tool message:
+
+tool result call_c0829938: {"words": 581, "distinct_words": 257, "mean_word_ms": 236.0, "pause_seconds": 40.43, "total_seconds": 177.54, "words_per_minute": 196.35}
+
+
+
+User message:
+
+<tools>
+["list_stimuli, whose description is <desc>List the stimulus TextGrid files (word and phone alignments of the audiobook chapters).</desc>. It takes arguments {}.", "word_stats, whose description is <desc>Word statistics for one stimulus: word count, distinct words, mean word duration, pause time,  total duration and speech rate in words per minute. Pause labels are not counted as words.    Args:      stimulus: TextGrid file name from list_stimuli, for example \"audio01.TextGrid\"  </desc>. It takes arguments {'stimulus': {'type': 'string'}}.", "submit, whose description is <desc>Submit the final outputs for the task.</desc>. It takes arguments {'stimuli': {'items': {'type': 'string'}, 'type': 'array', 'description': 'all stimulus file names'}, 'words': {'type': 'integer', 'description': 'number of words in audio01'}, 'words_per_minute': {'type': 'number', 'description': 'speech rate of audio01'}}."]
+</tools>
+
+<turn_budget>
+Turn 3 of 6 (3 more after this one).
+</turn_budget>
+
+Output format (replace placeholders):
+<next_thought>
+{next_thought}
+</next_thought>
+
+<tool_calls>
+{tool_calls}        # note: the value you produce must adhere to the JSON schema: {"type": "object", "$defs": {"ToolCall": {"type": "object", "properties": {"args": {"type": "object", "additionalProperties": true, "title": "Args"}, "name": {"type": "string", "title": "Name"}}, "required": ["name", "args"], "title": "ToolCall"}}, "properties": {"tool_calls": {"type": "array", "items": {"$ref": "#/$defs/ToolCall"}, "title": "Tool Calls"}}, "required": ["tool_calls"], "title": "ToolCalls"}
+</tool_calls>
+
+Use this format for text outputs. Put field tags on separate lines. Write string values literally, without XML or JSON escaping.
+
+
+Response:
+
+<next_thought>
+I now have the list of stimulus files and the word statistics for audio01.TextGrid. I can compile the final answer with the stimuli list, word count, and speech rate in words per minute and submit it.
+</next_thought>
+
+Tool calls:
+
+submit: {"stimuli": ["audio01.TextGrid"], "words": 581, "words_per_minute": 196.35}
+
+
+
+
+

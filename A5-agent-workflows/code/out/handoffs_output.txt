@@ -1,0 +1,14 @@
+
+Q: Can I share the raw EEG of my speech study on OpenNeuro if consent said 'research use only'?
+answered by: data_steward
+A: No, you cannot share raw EEG data on OpenNeuro if the consent specifies "research use only" without explicit permission to share data externally. Raw EEG data is highly sensitive and requires specific consent for public sharing. Contact the ethics board or institutional review board (IRB) to confirm whether the consent form allows for open sharing.
+    HandoffCallItem triage
+    HandoffOutputItem triage
+    MessageOutputItem data_steward
+
+Q: My TRF weights are around 1e-6. Is that a sensible size if the EEG is in volts?
+answered by: stats_helper
+A: TRF (Time-Resolved Filtering) weights of around $10^{-6}$ are generally reasonable when EEG signals are in volts, as they typically represent the strength of the relationship between input and output in the frequency domain. These small weights are consistent with the low signal amplitudes typical in EEG data, where voltages are in the microvolt (μV) range. Thus, $10^{-6}$ is a sensible scale for such applications.
+    HandoffCallItem triage
+    HandoffOutputItem triage
+    MessageOutputItem stats_helper

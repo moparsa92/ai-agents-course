@@ -1,0 +1,88 @@
+
+======================================================================
+APPROVAL NEEDED
+21 papers found for:
+  EEG speech envelope temporal response
+  EEG speech envelope reconstruction participants
+  EEG speech envelope tracking population
+
+  2024  Decoding Envelope and Frequency-Following EEG Responses to Continuous Speech Using Deep Ne
+  2009  Neural responses to uninterrupted natural speech can be extracted with precise temporal re
+  2025  Speech Reception Threshold Estimation via EEG‐Based Continuous Speech Envelope Reconstruct
+  2022  Prediction of Speech Intelligibility by Means of EEG Responses to Sentences in Noise
+  2009  Temporal Envelope of Time-Compressed Speech Represented in the Human Auditory Cortex
+  2023  Decoding of the speech envelope from EEG using the VLAAI deep neural network
+  2019  A speech envelope landmark for syllable encoding in human superior temporal gyrus
+  2024  Predictors for estimating subcortical EEG responses to continuous speech
+  2022  Robust decoding of the speech envelope from EEG recordings through deep neural networks
+  2022  Auditory attention decoding from EEG-based Mandarin speech envelope reconstruction
+  2026  Mutual information-guided subject disentanglement for cross-subject EEG speech envelope re
+  2016  Neural encoding of the speech envelope by children with developmental dyslexia
+  2022  Ear-EEG Measures of Auditory Attention to Continuous Speech
+  2024  Sea-Wave: Speech Envelope Reconstruction From Auditory EEG With an Adapted WaveNet
+  2021  Neural Markers of Speech Comprehension: Measuring EEG Tracking of Linguistic Speech Repres
+  2018  Neural tracking of the speech envelope in cochlear implant users
+  2021  Envelope reconstruction of speech and music highlights stronger tracking of speech at low 
+  2016  Auditory-Inspired Speech Envelope Extraction Methods for Improved EEG-Based Auditory Atten
+  2019  Evidence for enhanced neural tracking of the speech envelope underlying age-related speech
+  2014  Attentional Selection in a Cocktail Party Environment Can Be Decoded from Single-Trial EEG
+  2021  Effect of number and placement of EEG electrodes on measurement of neural tracking of spee
+======================================================================
+# Literature check
+
+**Question.** In EEG studies that relate brain responses to the continuous speech envelope (temporal response functions, envelope reconstruction or tracking), how many participants do studies test, and in which populations?
+
+**Search queries (planner).** `EEG speech envelope temporal response`; `EEG speech envelope reconstruction participants`; `EEG speech envelope tracking population`
+
+**Papers found:** 21. **Routed as empirical:** 18 ({'review-or-method': 1, 'empirical': 18, 'offtopic': 2}).
+
+## Paragraph (writer, accepted by reviewer: False, rounds: 3)
+
+In EEG studies that relate brain responses to the continuous speech envelope, participant numbers range from 18 to 90, with a median of 29 participants. Seven studies reported participant numbers: W2 (n = 20), W3 (n = 18), W4 (n = 26), W8 (n = 85), W10 (n = 36), W12 (n = 29), and W18 (n = 90). These studies included normal-hearing adults in 11 studies, with one study involving children and one involving hearing-impaired individuals; the populations of four studies were not stated. The studies with reported sample sizes include W2, W3, W4, W8, W10, W12, and W18 [W2, W3, W4, W8, W10, W12, W18].
+
+## Numbers (analyst)
+
+```json
+{
+ "studies_included": 18,
+ "studies_with_checked_n": 7,
+ "median_n": 29,
+ "min_n": 18,
+ "max_n": 90,
+ "populations": {
+  "normal-hearing adults": 11,
+  "not stated": 4,
+  "children": 1,
+  "hearing-impaired": 1
+ }
+}
+```
+
+![sample sizes](sample_sizes.png)
+
+## Extraction table
+
+| year | N | population | stimulus | checked | title |
+|---|---|---|---|---|---|
+| 2009 | None | normal-hearing adults | binaurally presented recording of a male speaker reading naturally from a classic work of fiction | yes | Neural responses to uninterrupted natural speech can be extracted with |
+| 2025 | 20 | normal-hearing adults | audiobook excerpts with varying background noise levels | yes | Speech Reception Threshold Estimation via EEG‐Based Continuous Speech  |
+| 2022 | 18 | normal-hearing adults | speech in noise test | yes | Prediction of Speech Intelligibility by Means of EEG Responses to Sent |
+| 2023 | 26 | normal-hearing adults | speech | yes | Decoding of the speech envelope from EEG using the VLAAI deep neural n |
+| 2024 | 24 | normal-hearing adults | continuous speech | no | Predictors for estimating subcortical EEG responses to continuous spee |
+| 2022 | None | not stated | clean speech | yes | Robust decoding of the speech envelope from EEG recordings through dee |
+| 2022 | None | normal-hearing adults | Mandarin | yes | Auditory attention decoding from EEG-based Mandarin speech envelope re |
+| 2026 | 85 | normal-hearing adults | speech envelopes | yes | Mutual information-guided subject disentanglement for cross-subject EE |
+| 2016 | None | children | semantically-unpredictable sentences in noise | yes | Neural encoding of the speech envelope by children with developmental  |
+| 2022 | 36 | normal-hearing adults | simultaneously presented speech streams | yes | Ear-EEG Measures of Auditory Attention to Continuous Speech |
+| 2024 | None | not stated | not stated | yes | Sea-Wave: Speech Envelope Reconstruction From Auditory EEG With an Ada |
+| 2021 | 29 | normal-hearing adults | audiobook speech | yes | Neural Markers of Speech Comprehension: Measuring EEG Tracking of Ling |
+| 2018 | None | hearing-impaired | speech envelope | yes | Neural tracking of the speech envelope in cochlear implant users |
+| 2021 | None | normal-hearing adults | speech and music | yes | Envelope reconstruction of speech and music highlights stronger tracki |
+| 2016 | None | not stated | not stated | yes | Auditory-Inspired Speech Envelope Extraction Methods for Improved EEG- |
+| 2019 | None | normal-hearing adults | natural speech masked by speech-weighted noise or a competing talker | yes | Evidence for enhanced neural tracking of the speech envelope underlyin |
+| 2014 | None | not stated | naturalistic multispeaker environment | yes | Attentional Selection in a Cocktail Party Environment Can Be Decoded f |
+| 2021 | 90 | normal-hearing adults | natural running speech | yes | Effect of number and placement of EEG electrodes on measurement of neu |
+
+Every row's evidence sentence is in `table.csv`; every model call is in `trace.jsonl`.
+
+{'plan+search': 6.4, 'route': 135.6, 'extract+check': 269.0, 'write+review': 547.2, 'total': 958.8}

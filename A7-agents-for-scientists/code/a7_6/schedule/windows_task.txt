@@ -1,0 +1,5 @@
+REM Windows: create a weekly task that runs the monitor every Monday at 07:00.
+REM Run once in a Command Prompt (change the paths to yours).
+schtasks /Create /SC WEEKLY /D MON /ST 07:00 /TN "A7 monitor" /TR "cmd /c cd /d D:\ai-agents-course\A7-agents-for-scientists\code\a7_6 && python monitor.py >> monitor.log 2>&1"
+REM Check it:   schtasks /Query /TN "A7 monitor"
+REM Remove it:  schtasks /Delete /TN "A7 monitor" /F

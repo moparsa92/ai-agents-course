@@ -1,0 +1,16 @@
+# secrets: never upload these
+.env
+.env.*
+*.env
+*api_key*
+*api*.txt
+
+.venv/
+__pycache__/
+*.pyc
+
+# unblurred raw screenshots: private, keep local
+_raw/
+
+# downloaded datasets: the scripts fetch them again
+**/code/data/

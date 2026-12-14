@@ -1,0 +1,45 @@
+
+======================================================================
+APPROVAL NEEDED
+24 papers found for:
+  EEG speech envelope participant number
+  temporal response function sample size
+  envelope tracking study population
+
+  2023  Decoding of the speech envelope from EEG using the VLAAI deep neural network
+  2024  On the speech envelope in the cortical tracking of speech
+  2022  Robust decoding of the speech envelope from EEG recordings through deep neural networks
+  2015  Decoding the attended speech stream with multi-channel EEG: implications for online, daily
+  2022  Auditory attention decoding from EEG-based Mandarin speech envelope reconstruction
+  2021  Neural Markers of Speech Comprehension: Measuring EEG Tracking of Linguistic Speech Repres
+  2021  Delta/theta band EEG differentially tracks low and high frequency speech-derived envelopes
+  2026  Decoding of speech acoustics from EEG: going beyond the amplitude envelope
+  2023  Eelbrain, a Python toolkit for time-continuous analysis with temporal response functions
+  2020  The empirical replicability of task-based fMRI as a function of sample size
+  2025  Replication value as a function of citation impact and sample size: response to commentari
+  2008  The Influence of Temporal Choice, Correlation, and Sample Size on Income Convergence
+  2014  Sample size matters: investigating the effect of sample size on a logistic regression susc
+  1999  ?sparse? temporal sampling in auditory fMRI
+  2023  The effects of data quantity on performance of temporal response function analyses of natu
+  2020  Modulation Spectra Capture EEG Responses to Speech Signals and Drive Distinct Temporal Res
+  2013  The Tracking of Speech Envelope in the Human Cortex
+  2010  A comprehensive population synthesis study of post-common envelope binaries
+  2008  Quasi-stars: accreting black holes inside massive envelopes
+  2018  Neural tracking of the speech envelope in cochlear implant users
+  2007  Climate envelope, life history traits and the resilience of birds facing global change
+  2025  The Utility of USPS Inbound Business Reply Envelope Tracking for Survey Data Collection
+  2019  Cortical Tracking of Complex Sound Envelopes: Modeling the Changes in Response with Intens
+  2022  Reduction in sound discrimination in noise is related to envelope similarity and not to a 
+======================================================================
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/ai-agents-course/A5-agent-workflows/code/paper_pipeline.py", line 324, in <module>
+    f"{'yes' if r.get('checked') else 'no'} | {r['title'][:70]} |" for r in rows)
+    
+  File "/mnt/attach/project-files/ai-agents-course/A5-agent-workflows/code/paper_pipeline.py", line 303, in main
+  File "/mnt/attach/project-files/ai-agents-course/A5-agent-workflows/code/workflow.py", line 139, in evaluate_optimize
+    ok, feedback = evaluate(draft)
+                   ~~~~~~~~^^^^^^^
+  File "/mnt/attach/project-files/ai-agents-course/A5-agent-workflows/code/paper_pipeline.py", line 298, in review
+    (out / "7_facts.json").write_text(json.dumps(facts, indent=1, ensure_ascii=False))
+                                    ^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'

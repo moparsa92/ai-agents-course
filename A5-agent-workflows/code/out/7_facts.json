@@ -1,0 +1,136 @@
+{
+ "summary": {
+  "studies_included": 18,
+  "studies_with_checked_n": 7,
+  "median_n": 29,
+  "min_n": 18,
+  "max_n": 90,
+  "populations": {
+   "normal-hearing adults": 11,
+   "not stated": 4,
+   "children": 1,
+   "hearing-impaired": 1
+  }
+ },
+ "studies": {
+  "W1": {
+   "title": "Neural responses to uninterrupted natural speech can be extracted with precise temporal resolution",
+   "year": 2009,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "binaurally presented recording of a male speaker reading naturally from a classic work of fiction"
+  },
+  "W2": {
+   "title": "Speech Reception Threshold Estimation via EEG‐Based Continuous Speech Envelope Reconstruction",
+   "year": 2025,
+   "n_participants": 20,
+   "population": "normal-hearing adults",
+   "stimulus": "audiobook excerpts with varying background noise levels"
+  },
+  "W3": {
+   "title": "Prediction of Speech Intelligibility by Means of EEG Responses to Sentences in Noise",
+   "year": 2022,
+   "n_participants": 18,
+   "population": "normal-hearing adults",
+   "stimulus": "speech in noise test"
+  },
+  "W4": {
+   "title": "Decoding of the speech envelope from EEG using the VLAAI deep neural network",
+   "year": 2023,
+   "n_participants": 26,
+   "population": "normal-hearing adults",
+   "stimulus": "speech"
+  },
+  "W6": {
+   "title": "Robust decoding of the speech envelope from EEG recordings through deep neural networks",
+   "year": 2022,
+   "n_participants": null,
+   "population": "not stated",
+   "stimulus": "clean speech"
+  },
+  "W7": {
+   "title": "Auditory attention decoding from EEG-based Mandarin speech envelope reconstruction",
+   "year": 2022,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "Mandarin"
+  },
+  "W8": {
+   "title": "Mutual information-guided subject disentanglement for cross-subject EEG speech envelope reconstruction",
+   "year": 2026,
+   "n_participants": 85,
+   "population": "normal-hearing adults",
+   "stimulus": "speech envelopes"
+  },
+  "W9": {
+   "title": "Neural encoding of the speech envelope by children with developmental dyslexia",
+   "year": 2016,
+   "n_participants": null,
+   "population": "children",
+   "stimulus": "semantically-unpredictable sentences in noise"
+  },
+  "W10": {
+   "title": "Ear-EEG Measures of Auditory Attention to Continuous Speech",
+   "year": 2022,
+   "n_participants": 36,
+   "population": "normal-hearing adults",
+   "stimulus": "simultaneously presented speech streams"
+  },
+  "W11": {
+   "title": "Sea-Wave: Speech Envelope Reconstruction From Auditory EEG With an Adapted WaveNet",
+   "year": 2024,
+   "n_participants": null,
+   "population": "not stated",
+   "stimulus": "not stated"
+  },
+  "W12": {
+   "title": "Neural Markers of Speech Comprehension: Measuring EEG Tracking of Linguistic Speech Representations, Controlling the Speech Acoustics",
+   "year": 2021,
+   "n_participants": 29,
+   "population": "normal-hearing adults",
+   "stimulus": "audiobook speech"
+  },
+  "W13": {
+   "title": "Neural tracking of the speech envelope in cochlear implant users",
+   "year": 2018,
+   "n_participants": null,
+   "population": "hearing-impaired",
+   "stimulus": "speech envelope"
+  },
+  "W14": {
+   "title": "Envelope reconstruction of speech and music highlights stronger tracking of speech at low frequencies",
+   "year": 2021,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "speech and music"
+  },
+  "W15": {
+   "title": "Auditory-Inspired Speech Envelope Extraction Methods for Improved EEG-Based Auditory Attention Detection in a Cocktail Party Scenario",
+   "year": 2016,
+   "n_participants": null,
+   "population": "not stated",
+   "stimulus": "not stated"
+  },
+  "W16": {
+   "title": "Evidence for enhanced neural tracking of the speech envelope underlying age-related speech-in-noise difficulties",
+   "year": 2019,
+   "n_participants": null,
+   "population": "normal-hearing adults",
+   "stimulus": "natural speech masked by speech-weighted noise or a competing talker"
+  },
+  "W17": {
+   "title": "Attentional Selection in a Cocktail Party Environment Can Be Decoded from Single-Trial EEG",
+   "year": 2014,
+   "n_participants": null,
+   "population": "not stated",
+   "stimulus": "naturalistic multispeaker environment"
+  },
+  "W18": {
+   "title": "Effect of number and placement of EEG electrodes on measurement of neural tracking of speech",
+   "year": 2021,
+   "n_participants": 90,
+   "population": "normal-hearing adults",
+   "stimulus": "natural running speech"
+  }
+ }
+}

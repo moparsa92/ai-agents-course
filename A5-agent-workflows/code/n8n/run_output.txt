@@ -1,0 +1,23 @@
+n8n execute --id=a5PaperDigest01 --rawOutput   (n8n 2.50.9, local Qwen3-4B-Instruct through the D0 server)
+
+Start                  success      0.0 s   1 item(s)
+Search OpenAlex        success      0.5 s   1 item(s)
+One item per paper     success      0.0 s   5 item(s)
+Rebuild abstract       success      0.0 s   5 item(s)
+Model for extractor    success     21.0 s   0 item(s)
+Structured output      success      0.0 s   0 item(s)
+Extractor agent        success     89.6 s   5 item(s)
+Checker (code)         success      0.0 s   5 item(s)
+Collect the facts      success      0.0 s   1 item(s)
+Model for writer       success     20.8 s   0 item(s)
+Writer agent           success     20.9 s   1 item(s)
+
+Checker (code) output:
+  W1 2025 n=20 checked=True (quote found and contains the number)  Speech Reception Threshold Estimation via EEG‐Based Continuous Speech 
+  W2 2022 n=18 checked=True (quote found and contains the number)  Prediction of Speech Intelligibility by Means of EEG Responses to Sent
+  W3 2009 n=None checked=True (no number reported)  Neural responses to uninterrupted natural speech can be extracted with
+  W4 2024 n=None checked=False (quote missing from abstract or without the number)  Predictors for estimating subcortical EEG responses to continuous spee
+  W5 2020 n=19 checked=True (quote found and contains the number)  The Effect of Stimulus Choice on an EEG-Based Objective Measure of Spe
+
+Writer agent output:
+  The studies tested a total of 57 participants: 20 in the 2025 study [W1], 18 in the 2022 study [W2], and 19 in the 2020 study [W5]. The 2009 study [W3] had no participants reported. All studies included normal-hearing adults as the population.

@@ -1,0 +1,67 @@
+{
+ "envelope": {
+  "mean_r": 0.0223,
+  "top16_r": 0.0658
+ },
+ "layer 0": {
+  "mean_r": 0.0046,
+  "top16_r": 0.0555
+ },
+ "layer 1": {
+  "mean_r": -0.0084,
+  "top16_r": 0.0437
+ },
+ "layer 2": {
+  "mean_r": -0.0163,
+  "top16_r": 0.0342
+ },
+ "layer 3": {
+  "mean_r": -0.0039,
+  "top16_r": 0.0482
+ },
+ "layer 4": {
+  "mean_r": -0.0184,
+  "top16_r": 0.0373
+ },
+ "layer 5": {
+  "mean_r": -0.0177,
+  "top16_r": 0.0349
+ },
+ "layer 6": {
+  "mean_r": -0.0154,
+  "top16_r": 0.04
+ },
+ "layer 7": {
+  "mean_r": -0.0226,
+  "top16_r": 0.0249
+ },
+ "layer 8": {
+  "mean_r": -0.0173,
+  "top16_r": 0.0334
+ },
+ "layer 9": {
+  "mean_r": -0.0172,
+  "top16_r": 0.0297
+ },
+ "layer 10": {
+  "mean_r": -0.012,
+  "top16_r": 0.0296
+ },
+ "layer 11": {
+  "mean_r": -0.0333,
+  "top16_r": 0.0344
+ },
+ "layer 12": {
+  "mean_r": -0.0291,
+  "top16_r": 0.0217
+ },
+ "layer 6, reversed audio (control)": {
+  "mean_r": -0.0015,
+  "top16_r": 0.0527
+ },
+ "envelope_null": {
+  "null_mean": -0.0032,
+  "null_p95": 0.0195,
+  "p": 0.05
+ }
+}

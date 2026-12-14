@@ -1,0 +1,23 @@
+
+wav2vec 2.0: 13 layers, 8869 frames, 32 s so far
+
+EEG 177.6 s at 64 Hz, 128 channels; lags 0-400 ms; 16 PCs per layer
+
+features                                mean r  top-16 mean r
+envelope                                0.0223         0.0658
+layer 0                                -0.0048         0.0461
+layer 1                                -0.0142         0.0373
+layer 2                                -0.0230         0.0274
+layer 3                                -0.0051         0.0475
+layer 4                                -0.0248         0.0298
+layer 5                                -0.0254         0.0228
+layer 6                                -0.0243         0.0223
+layer 7                                -0.0226         0.0257
+layer 8                                -0.0173         0.0334
+layer 9                                -0.0175         0.0315
+layer 10                               -0.0116         0.0318
+layer 11                               -0.0343         0.0332
+layer 12                               -0.0305         0.0207
+layer 6, reversed audio (control)      -0.0044         0.0478
+
+total 67 s

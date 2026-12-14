@@ -1,0 +1,11 @@
+{
+  "envelope_r": 0.0226,
+  "envelope_null_p95": 0.0168,
+  "envelope_p": 0.059,
+  "envelope_tracked": false,
+  "best_layer": "layer 12",
+  "best_layer_r": -0.0266,
+  "best_layer_control_r": -0.0059,
+  "layer_beats_envelope": false,
+  "conclusion": "The envelope is not tracked (mean r = 0.0226 < 95th percentile of null = 0.0168). No layer beats the envelope in tracking, as all layers have lower mean r and fail to surpass the envelope in both tracking and control. The layer with the highest mean r (layer 12) is not better than the envelope, and its reversed control is not significantly better than the real layer."
+}

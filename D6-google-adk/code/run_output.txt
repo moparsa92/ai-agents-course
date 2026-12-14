@@ -1,0 +1,7 @@
+[speech_stimuli_assistant] call list_stimuli({})
+[tool] list_stimuli -> {'result': 'audio01.TextGrid'}
+[speech_stimuli_assistant] call word_stats({'stimulus': 'audio01.TextGrid'})
+[tool] word_stats -> {'result': '{"words": 581, "distinct_words": 257, "mean_word_ms": 236.0, "pause_seconds": 40.43, "total_seconds": 177.54, "words_per_minute": 196.35}'
+
+FINAL: The stimulus files are: audio01.TextGrid. For audio01.TextGrid, it has 581 words and a speech rate of 196.35 words per minute.
+correct: True   events in session: 6   seconds: 36

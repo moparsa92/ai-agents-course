@@ -1,0 +1,8 @@
+[assistant:function_call] list_stimuli
+[tool:function_result] audio01.TextGrid
+[assistant:function_call] word_stats
+[tool:function_result] {"words": 581, "distinct_words": 257, "mean_word_ms": 236.0, "pause_seconds": 40.43, "total_seconds": 177.54, "words_per_minute": 196.35}
+[assistant:text] The stimulus files are: audio01.TextGrid. For audio01.TextGrid, it has 581 words and a speech rate of 196.35 words per minute.
+
+FINAL: The stimulus files are: audio01.TextGrid. For audio01.TextGrid, it has 581 words and a speech rate of 196.35 words per minute.
+correct: True   usage: {'total_token_count': 1297, 'output_token_count': 85, 'input_token_count': 1212}   seconds: 187

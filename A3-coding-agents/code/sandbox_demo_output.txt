@@ -1,0 +1,8 @@
+== default profile (read-only)
+sh: 1: cannot create inside.txt: Read-only file system
+sh: 2: cannot create ~/outside.txt: Read-only file system
+net-blocked
+== :workspace profile
+wrote-inside
+sh: 2: cannot create ~/outside.txt: Read-only file system
+net-blocked

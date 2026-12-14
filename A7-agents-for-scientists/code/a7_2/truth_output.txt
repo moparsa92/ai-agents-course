@@ -1,0 +1,29 @@
+1. 512.0 Hz, 128 channels, EEG 196.0 s, audio 177.563 s
+   The README says each recording starts with its audio and runs longer, so crop to the audio.
+2. markers in the .vmrk file: 0; annotations MNE found: 0
+3. raw values as MNE reads them (MNE says volts): median |x| = 4503
+   after 1-40 Hz and average reference: median SD = 6.35 'volts'
+   Scalp EEG is tens of microvolts. A median SD of about 7 V is impossible, and 7 uV is typical,
+   so the stored numbers are microvolts labelled as volts: the scale is off by a factor of 10^6.
+   Multiplying by 1e6 to 'convert to microvolts', as most code does, would give about 7 million uV.
+4. dB above the local baseline: {50: 0.3, 60: 2.5, 100: 1.2, 120: 0.2, 150: 0.5, 180: 0.7}
+   At most 2.5 dB anywhere: no meaningful line noise (BioSemi's active electrodes and
+   driven-right-leg circuit suppress it). The JSON says PowerLineFrequency n/a. No notch is needed
+   for a 1-40 Hz analysis, and a 50 or 60 Hz notch would only add filter ringing.
+5. alpha peak (mean over channels, 0.125 Hz resolution): 9.75 Hz
+6. robust z > 5: ['C13', 'C14', 'C15', 'C17', 'C18', 'C19', 'C20', 'C27', 'C28']; flat: []
+   their y positions (front of head is positive): {'C13': 0.073, 'C14': 0.084, 'C15': 0.089, 'C17': 0.095, 'C18': 0.094, 'C19': 0.089, 'C20': 0.08, 'C27': 0.084, 'C28': 0.089}
+   C13: SD in 1-4 Hz = 11.2, in 8-40 Hz = 4.3
+   A1: SD in 1-4 Hz = 3.0, in 8-40 Hz = 4.9
+   blink-like events found on C13: 22 (7.4 per minute)
+   The extra variance is slow (1-4 Hz) and only at the front, above the eyes: blinks and eye
+   movements, not broken channels.
+   Remove that with ICA or regression, not by dropping the channels.
+   - amplitudes are microvolts stored with volt units (factor 10^6)
+   - no events in the marker file: alignment relies on the README (recording starts with the audio)
+   - EEG is 18.4 s longer than the audio: crop it
+   - recording is unreferenced (README): re-reference before anything else
+   - README says BioSemi, the JSON says Manufacturer = Brain Products (the BrainVision file format)
+   - no electrode positions in the files: the BioSemi 128 montage has to be added
+   - frontal channels carry eye activity
+saved out/truth.json

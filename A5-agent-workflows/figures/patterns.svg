@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1900" viewBox="0 0 1640 1900" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="0" y="0" width="1640" height="1900" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="40" y="60" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a" text-anchor="start">Seven ways to connect agents</text>
+<text xml:space="preserve" x="40" y="94" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#475569" text-anchor="start">Every multi-agent system you will meet is built from these, usually several at once.</text>
+<rect x="30" y="120" width="780" height="420" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text xml:space="preserve" x="50" y="156" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">1  Chain (pipeline)</text>
+<text xml:space="preserve" x="50" y="180" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">Fixed steps in a fixed order. Each output is the next input.</text>
+<rect x="45" y="330" width="90" height="50" rx="25" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text xml:space="preserve" x="90" y="361" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#475569" text-anchor="middle">input</text>
+<rect x="175" y="315" width="150" height="80" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="250.0" y="351.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Agent A</text>
+<text xml:space="preserve" x="250.0" y="373.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">extract</text>
+<rect x="375" y="315" width="150" height="80" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="450.0" y="351.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Agent B</text>
+<text xml:space="preserve" x="450.0" y="373.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">analyse</text>
+<rect x="575" y="315" width="150" height="80" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="650.0" y="351.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Agent C</text>
+<text xml:space="preserve" x="650.0" y="373.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">write</text>
+<path d="M135 355 H171" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M325 355 H371" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M525 355 H571" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M725 355 H765" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="425" y="435" width="210" height="44" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text xml:space="preserve" x="530" y="463" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#d97706" text-anchor="middle">gate: check before going on</text>
+<path d="M475 395 V433" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+<rect x="830" y="120" width="780" height="420" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text xml:space="preserve" x="850" y="156" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">2  Routing</text>
+<text xml:space="preserve" x="850" y="180" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">A classifier sends each input down one of several paths.</text>
+<rect x="845" y="330" width="90" height="50" rx="25" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text xml:space="preserve" x="890" y="361" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#475569" text-anchor="middle">input</text>
+<rect x="975" y="315" width="150" height="80" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="1050.0" y="351.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Router</text>
+<text xml:space="preserve" x="1050.0" y="373.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">classifies</text>
+<path d="M935 355 H971" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1245" y="220" width="180" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1335.0" y="251.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Path 1</text>
+<text xml:space="preserve" x="1335.0" y="273.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">empirical study</text>
+<path d="M1125 355 L1241 255" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1245" y="325" width="180" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1335.0" y="356.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Path 2</text>
+<text xml:space="preserve" x="1335.0" y="378.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">review</text>
+<path d="M1125 355 L1241 360" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1245" y="430" width="180" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1335.0" y="461.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Path 3</text>
+<text xml:space="preserve" x="1335.0" y="483.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">off-topic: drop</text>
+<path d="M1125 355 L1241 465" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="1445" y="360" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#7c3aed" text-anchor="start">only one path runs</text>
+<rect x="30" y="560" width="780" height="420" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text xml:space="preserve" x="50" y="596" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">3  Parallel (map, then merge)</text>
+<text xml:space="preserve" x="50" y="620" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">The same agent on many inputs at once; code merges the results.</text>
+<rect x="45" y="770" width="90" height="50" rx="25" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text xml:space="preserve" x="90" y="801" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#475569" text-anchor="middle">items</text>
+<rect x="245" y="660" width="170" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="330.0" y="691.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Agent (copy 1)</text>
+<text xml:space="preserve" x="330.0" y="713.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">paper 1</text>
+<path d="M135 795 L241 695" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M415 695 L521 795" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="245" y="765" width="170" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="330.0" y="796.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Agent (copy 2)</text>
+<text xml:space="preserve" x="330.0" y="818.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">paper 2</text>
+<path d="M135 795 L241 800" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M415 800 L521 795" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="245" y="870" width="170" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="330.0" y="901.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Agent (copy 3)</text>
+<text xml:space="preserve" x="330.0" y="923.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">paper 3</text>
+<path d="M135 795 L241 905" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M415 905 L521 795" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="525" y="755" width="160" height="80" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text xml:space="preserve" x="605.0" y="791.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Merge (code)</text>
+<text xml:space="preserve" x="605.0" y="813.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">table, vote</text>
+<text xml:space="preserve" x="245" y="960" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="start">same agent, many inputs, at the same time</text>
+<rect x="830" y="560" width="780" height="420" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text xml:space="preserve" x="850" y="596" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">4  Orchestrator-workers</text>
+<text xml:space="preserve" x="850" y="620" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">A planner decides the subtasks at run time and hands them out.</text>
+<rect x="845" y="660" width="90" height="50" rx="25" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text xml:space="preserve" x="890" y="691" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#475569" text-anchor="middle">goal</text>
+<rect x="975" y="645" width="220" height="80" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="1085.0" y="681.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Orchestrator</text>
+<text xml:space="preserve" x="1085.0" y="703.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">plans the subtasks</text>
+<path d="M935 685 H971" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="885" y="800" width="180" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="975.0" y="831.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Worker 1</text>
+<text xml:space="preserve" x="975.0" y="853.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">search A</text>
+<path d="M1085 725 L975 796" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M975 870 L1305 906" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1105" y="800" width="180" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1195.0" y="831.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Worker 2</text>
+<text xml:space="preserve" x="1195.0" y="853.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">search B</text>
+<path d="M1085 725 L1195 796" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M1195 870 L1305 906" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1325" y="800" width="180" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1415.0" y="831.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Worker 3</text>
+<text xml:space="preserve" x="1415.0" y="853.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">search C</text>
+<path d="M1085 725 L1415 796" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M1415 870 L1305 906" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1245" y="900" width="180" height="54" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text xml:space="preserve" x="1335.0" y="933.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Merge</text>
+<text xml:space="preserve" x="1245" y="690" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">the number and kind of</text>
+<text xml:space="preserve" x="1245" y="708" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">subtasks is decided at run time</text>
+<rect x="30" y="1000" width="780" height="420" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text xml:space="preserve" x="50" y="1036" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">5  Evaluator-optimizer</text>
+<text xml:space="preserve" x="50" y="1060" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">One agent writes, another checks, feedback goes back, bounded.</text>
+<rect x="45" y="1210" width="90" height="50" rx="25" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text xml:space="preserve" x="90" y="1241" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#475569" text-anchor="middle">task</text>
+<rect x="185" y="1195" width="170" height="80" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="270.0" y="1231.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Generator</text>
+<text xml:space="preserve" x="270.0" y="1253.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">writes a draft</text>
+<rect x="475" y="1195" width="170" height="80" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text xml:space="preserve" x="560.0" y="1231.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Evaluator</text>
+<text xml:space="preserve" x="560.0" y="1253.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">checks it</text>
+<path d="M135 1235 H181" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M355 1220 H471" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="413" y="1210" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">draft</text>
+<path d="M560 1275 V1330 H270 V1279" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="415" y="1355" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">feedback (until OK or max rounds)</text>
+<path d="M645 1235 H725" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="685" y="1220" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#059669" text-anchor="middle">OK</text>
+<rect x="830" y="1000" width="780" height="420" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text xml:space="preserve" x="850" y="1036" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">6  Handoff</text>
+<text xml:space="preserve" x="850" y="1060" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">Triage passes the whole conversation to the specialist who owns it.</text>
+<rect x="845" y="1210" width="90" height="50" rx="25" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text xml:space="preserve" x="890" y="1241" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#475569" text-anchor="middle">request</text>
+<rect x="975" y="1195" width="150" height="80" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text xml:space="preserve" x="1050.0" y="1231.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Triage</text>
+<text xml:space="preserve" x="1050.0" y="1253.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">who owns this?</text>
+<path d="M935 1235 H971" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1245" y="1100" width="190" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1340.0" y="1131.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Statistics agent</text>
+<text xml:space="preserve" x="1340.0" y="1153.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">takes over</text>
+<path d="M1125 1235 L1241 1135" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="1245" y="1205" width="190" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1340.0" y="1246.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Data agent</text>
+<path d="M1125 1235 L1241 1240" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+<rect x="1245" y="1310" width="190" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="1340.0" y="1351.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Writing agent</text>
+<path d="M1125 1235 L1241 1345" fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+<path d="M1435 1135 H1545" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="1445" y="1170" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="start">answers the user</text>
+<text xml:space="preserve" x="1445" y="1188" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="start">directly</text>
+<rect x="30" y="1440" width="780" height="420" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text xml:space="preserve" x="50" y="1476" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">7  Human in the loop</text>
+<text xml:space="preserve" x="50" y="1500" font-family="Inter, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">The workflow pauses until a person decides.</text>
+<rect x="55" y="1635" width="160" height="80" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="135.0" y="1671.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Agents</text>
+<text xml:space="preserve" x="135.0" y="1693.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">propose</text>
+<rect x="295" y="1620" width="200" height="110" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2.5"/>
+<text xml:space="preserve" x="395" y="1665" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#d97706" text-anchor="middle">A person</text>
+<text xml:space="preserve" x="395" y="1690" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">approves, edits</text>
+<text xml:space="preserve" x="395" y="1708" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">or stops</text>
+<rect x="575" y="1635" width="160" height="80" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text xml:space="preserve" x="655.0" y="1671.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Agents</text>
+<text xml:space="preserve" x="655.0" y="1693.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">act</text>
+<path d="M215 1675 H291" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M495 1675 H571" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="395" y="1780" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">before anything costly or hard to undo:</text>
+<text xml:space="preserve" x="395" y="1800" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">sending, deleting, spending, publishing</text>
+<rect x="830" y="1440" width="780" height="420" rx="14" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text xml:space="preserve" x="850" y="1476" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" text-anchor="start">Who decides the next step?</text>
+<text xml:space="preserve" x="860" y="1540" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#2563eb" text-anchor="start">Workflow</text>
+<text xml:space="preserve" x="980" y="1540" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">your code decides; models fill in the steps</text>
+<text xml:space="preserve" x="860" y="1592" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#2563eb" text-anchor="start"></text>
+<text xml:space="preserve" x="980" y="1592" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">predictable, cheap, testable: patterns 1, 2, 3, 5, 7</text>
+<text xml:space="preserve" x="860" y="1644" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#7c3aed" text-anchor="start">Agent</text>
+<text xml:space="preserve" x="980" y="1644" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">the model decides the next step at run time</text>
+<text xml:space="preserve" x="860" y="1696" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#7c3aed" text-anchor="start"></text>
+<text xml:space="preserve" x="980" y="1696" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">flexible, costlier, harder to test: patterns 4, 6</text>
+<text xml:space="preserve" x="860" y="1748" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#059669" text-anchor="start">Rule</text>
+<text xml:space="preserve" x="980" y="1748" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="start">use the least autonomy that does the job</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NDQ3MDA2My1kMWZmLTRjOTktOTI4ZS1hM2Q0N2JhMjRjOTkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDxh3CBx4K5vmQ9yy4pInssAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5YjRmNjdkZC00ZTU0LTQyOTItYWQ2NS05NGY4MTdkMThkMGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7FwDfNLs2KBE9z2SR9WHHwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggLOLm+2qWlOEV98MEgSnYveDlyI9dhiZ7K0QDND7KtJSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJ5w743SAFOO36MsGFt8mVAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMKNkEcnbT6wNHtrQQJ7w7irzjeMF/+dXyqon7rbYtm8ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWCJZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk0NDcwMDYzLWQxZmYtNGM5OS05MjhlLWEzZDQ3YmEyNGM5OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE1YTdjMDhlLWRkYzMtNDcwZS04NDU3LTRlYmRmZGY3M2M2ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAs4ub7apaU4RX3wwSBKdi94OXIj12GJnsrRAM0Psq0lKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggU4YFwA3YfoFudZiNT3FxAem+DyJS5R0pKeK5ndvD+yKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggJwzdzmsrxZ3rxCgaBxAGw7UAmSHPnPIee3ot6Pa9avF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQL5Z74VbSMinJPNf/uSS51qmfHpMvlKCrNOGvMU57W1cOWwOqnvR7wkAg6ZbhYp6LDGEQw51mP6xp7NT33+TsSE=</c2pa:manifest></metadata></svg>

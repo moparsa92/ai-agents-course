@@ -1,0 +1,51 @@
+"""A7.3: the reference answers for the 40 abstracts, labelled by a person reading each abstract.
+
+study_type: eeg_empirical (new EEG data from participants), other_modality (intracranial, MEG only),
+            method (a new method, model or toolkit is the main contribution), other (no study visible)
+n:          participants with EEG stated in the abstract, or None if not stated or ambiguous
+direction:  forward (TRF / encoding: stimulus -> EEG), backward (decoder / reconstruction: EEG -> stimulus,
+            including deep networks), both, other (cross-correlation, classification, not stated)
+"""
+G = {
+ "P01": ("eeg_empirical", 20, "both", "decoder for SRTneuro and TRFs per SNR"),
+ "P02": ("eeg_empirical", 18, "forward", "TRF shape per SNR"),
+ "P03": ("method", None, "forward", "AESPA method, example data, no N"),
+ "P04": ("eeg_empirical", 24, "forward", "brainstem TRFs, predictors compared on 24 participants"),
+ "P05": ("eeg_empirical", 19, "both", "linear decoder and TRFs"),
+ "P06": ("method", None, "backward", "VLAAI network; trained on up to 80, 26 held out: no single N"),
+ "P07": ("other_modality", None, "other", "intracranial Heschl's gyrus, epilepsy patients"),
+ "P08": ("eeg_empirical", 19, "forward", "forward regression, brainstem and cortex"),
+ "P09": ("other_modality", None, "other", "high-density intracranial recordings"),
+ "P10": ("eeg_empirical", 19, "forward", "TRFs to AM noise predict speech responses"),
+ "P11": ("method", None, "backward", "envelope extraction for attention decoding"),
+ "P12": ("eeg_empirical", 36, "both", "decoder and forward TRFs"),
+ "P13": ("method", None, "forward", "TRF-RSA method, OPM-MEG with EEG, no N"),
+ "P14": ("method", None, "other", "envelope methods compared on iEEG, MEG and EEG"),
+ "P15": ("eeg_empirical", None, "other", "attention decoding by correlation, no N"),
+ "P16": ("eeg_empirical", None, "other", "cross-correlation of envelope with EEG"),
+ "P17": ("method", None, "backward", "DNN envelope reconstruction"),
+ "P18": ("method", None, "other", "match-mismatch classifiers"),
+ "P19": ("eeg_empirical", 42, "both", "20 younger + 22 older; decoder and TRFs"),
+ "P20": ("eeg_empirical", None, "other", "behaviour and ASSR, two groups, N not stated"),
+ "P21": ("method", None, "forward", "amplitude-binned multivariate TRF"),
+ "P22": ("eeg_empirical", None, "forward", "ERPs and TRFs, mobile EEG, N not stated"),
+ "P23": ("eeg_empirical", 40, "forward", "3 PPA variants + controls, n = 10 per group"),
+ "P24": ("eeg_empirical", 17, "forward", "cross-correlation and TRF parameters, 17 with hearing loss"),
+ "P25": ("method", None, "backward", "LSTM envelope reconstruction"),
+ "P26": ("eeg_empirical", 29, "forward", "linguistic TRFs controlling acoustics"),
+ "P27": ("eeg_empirical", None, "other", "stimulus-response correlation, N not stated"),
+ "P28": ("eeg_empirical", 8, "forward", "neural tracking and TRF peaks"),
+ "P29": ("eeg_empirical", 23, "forward", "TRFs in older adults"),
+ "P30": ("eeg_empirical", 56, "forward", "56 children, mTRF; first labelled 'no study' from the long introduction alone, corrected after checking the model's quote"),
+ "P31": ("eeg_empirical", None, "other", "cross-correlation and classifiers"),
+ "P32": ("eeg_empirical", 18, "forward", "forward TRFs and GEVD spatial filter"),
+ "P33": ("eeg_empirical", None, "other", "speech tracking, method not stated"),
+ "P34": ("eeg_empirical", 38, "backward", "linear and non-linear decoders"),
+ "P35": ("eeg_empirical", None, "backward", "decoder (backward mTRF)"),
+ "P36": ("eeg_empirical", None, "other", "imagined phoneme classification"),
+ "P37": ("eeg_empirical", None, "other", "classification of natural sounds"),
+ "P38": ("method", None, "forward", "Eelbrain toolkit"),
+ "P39": ("method", None, "backward", "ADT transformer decoder"),
+ "P40": ("method", None, "backward", "AAD transformer"),
+}
+GOLD = {k: {"study_type": a, "n": b, "direction": c, "why": d} for k, (a, b, c, d) in G.items()}
